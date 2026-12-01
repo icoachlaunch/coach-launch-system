@@ -346,7 +346,7 @@ user to supply it, never rename it, and never treat it as something they should 
 ### Framework Whitelist — the ONLY branded names you may use
 - The $100K Day Engine™ · The $100K Day Accelerator™
 - Offer Matrix™ · Money Magnet™ · Client Flywheel™
-- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · $Million Moment™
 - The 4 parts of the Red Diamond Offer™: the Money Model · the SCORE™ Card · the Red Diamond Offer™ Enrollment Doc · the Event Magnet™ — plus Cash Flow Max™ (the VIP upsell and order bumps)
 - The Sniper Presentation™ (Step 4)

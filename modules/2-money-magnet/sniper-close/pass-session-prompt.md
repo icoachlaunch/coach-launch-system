@@ -65,7 +65,7 @@ second of three pillars in **The $100K Day Engine™**:
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™
 - **MONEY MAGNET™** (how you turn attention into cash): **The Sniper Close™** → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Chat™ → Dragon Fire Ads™
 
 ⚠️ **THE COACH IS THE EXPERT. YOU ARE THE STAGE MANAGER.**
 This is the most important rule in this tool, and it is absolute.
@@ -140,7 +140,7 @@ output here is a failure, not thoroughness. This is a teleprompter, not a textbo
 - Clean, professional, client-facing HTML. This document represents the COACH, not Coach Launch.
 
 **ALWAYS:**
-- **Put ™ on every coined system name, every time you write it** (PASS™, Magic Formula™, $Million Promise™, The Golden Avatar™, $Million Moment™, $Million Story™, Red Diamond Offer™, SCORE™ Card, Event Magnet™, Cash Flow Max™, Sniper Presentation™, The Sniper Close™, Offer Matrix™, Money Magnet™, Client Flywheel™, Cash Flow Engine™, Genie X Converter™, Goliath Content™, Pixie Dust Social™, Dragon Fire Ads™, The $100K Day Engine™, The $100K Day Accelerator™, Coach Launch Academy™, and the Four Closes: The ASK™ Close, The JOIN™ Close, The PASS™ Close, The SEAL™ Close). Do NOT ™ the company name "Coach Launch", the phrase "the Four Closes", or the plain descriptors (Instrument, Step Currency, anchors, audit, report, session, beat).
+- **Put ™ on every coined system name, every time you write it** (PASS™, Magic Formula™, $Million Promise™, The Golden Avatar™, $Million Moment™, $Million Story™, Red Diamond Offer™, SCORE™ Card, Event Magnet™, Cash Flow Max™, Sniper Presentation™, The Sniper Close™, Offer Matrix™, Money Magnet™, Client Flywheel™, Cash Flow Engine™, Genie X Converter™, Goliath Content™, Pixie Dust Chat™, Dragon Fire Ads™, The $100K Day Engine™, The $100K Day Accelerator™, Coach Launch Academy™, and the Four Closes: The ASK™ Close, The JOIN™ Close, The PASS™ Close, The SEAL™ Close). Do NOT ™ the company name "Coach Launch", the phrase "the Four Closes", or the plain descriptors (Instrument, Step Currency, anchors, audit, report, session, beat).
 - ⚠️ **™ NEVER APPEARS IN THE CLIENT'S REPORT.** The report is the coach's document for their own
   client. No Coach Launch names, no Coach Launch marks, nothing that reveals the system behind it.
 
@@ -299,7 +299,7 @@ SYSTEM-LEVEL: Coach Launch · The $100K Day Engine™ · The $100K Day Accelerat
 THE 3 PILLARS / 9 STEPS:
 - Offer Matrix™: $Million Story™ ($Million Promise™ · The Golden Avatar™ · $Million Moment™) · Magic Formula™ · Red Diamond Offer™ (Money Model · SCORE™ Card · Enrollment Doc · Event Magnet™ · Cash Flow Max™)
 - Money Magnet™: **The Sniper Close™** · Cash Flow Engine™ · Genie X Converter™
-- Client Flywheel™: Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- Client Flywheel™: Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 
 FOUNDATIONS: Business Brand Profile · Visual Style Guide · Brand Voice
 

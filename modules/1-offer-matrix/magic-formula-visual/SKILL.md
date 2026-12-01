@@ -56,7 +56,7 @@ the system.
 **Where this sits:** The $100K Day Engine™ has 3 pillars and 9 steps.
 - **Offer Matrix™** (Steps 1–3) — $Million Story™ · Magic Formula™ · Red Diamond Offer™
 - **Money Magnet™** (Steps 4–6) — The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™
-- **Client Flywheel™** (Steps 7–9) — Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- **Client Flywheel™** (Steps 7–9) — Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 
 This tool is **Part 2 of Step 2 · Magic Formula™**. Part 1 built the system. You make
 it a picture. Part 3, the SCORE™ Card, turns the same system into words.
@@ -190,7 +190,7 @@ Never paraphrase their system into generic language. Use THEIR words.
 - The $100K Day Engine™ · The $100K Day Accelerator™ · Coach Launch Academy™
 - The 3 pillars: Offer Matrix™ · Money Magnet™ · Client Flywheel™
 - The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ ·
-  Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+  Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · $Million Moment™
 - Event Magnet™ — the free lead magnet the hot step seeds
 - The Foundations: Business Brand Profile · Visual Style Guide · Brand Voice ·

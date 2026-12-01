@@ -35,7 +35,7 @@ STEPS = {
     5: ("Cash Flow Engine™",  "Profit before anyone shows up"),
     6: ("Genie X Converter™", "Close sales while you sleep"),
     7: ("Goliath Content™",   "10X output, zero overwhelm"),
-    8: ("Pixie Dust Social™", "Premium buyers for $5 a day"),
+    8: ("Pixie Dust Chat™", "Premium buyers for $5 a day"),
     9: ("Dragon Fire Ads™",   "Fill every event on demand"),
 }
 STEP_ORDINAL = {1:"first",2:"second",3:"third",4:"fourth",5:"fifth",
@@ -53,8 +53,8 @@ STEP_BY_FILE = {
     "presentation-engine":4, "the-presentation-engine":4,
     "cash-flow-engine":5, "cashflow-engine":5, "authority-detonator":5,
     "genie-x-converter":6, "genie-x":6,
-    "goliath-content":7, "goliath-content-map":7, "program-module-specs":7,
-    "pixie-dust-social":8, "pixie-dust":8,
+    "goliath-content":7, "goliath-content-map":7, "program-module-specs":7, "copy-chief":7,
+    "pixie-dust-chat":8, "pixie-dust":8,
     "dragon-fire-ads":9, "dragon-fire":9,
 }
 # nice display names for the known sub-part guides (else defaults to step name)
@@ -68,6 +68,7 @@ ASSET_BY_FILE = {
     "presentation-engine":"The Presentation Engine™",
     "goliath-content-map":"Goliath Content™ Map",
     "program-module-specs":"Program Module Specs",
+    "copy-chief":"The Copy Chief™",
 }
 
 MAP_START = "  <!-- ============ THE MAP (3 PILLARS / 9 STEPS) ============ -->"

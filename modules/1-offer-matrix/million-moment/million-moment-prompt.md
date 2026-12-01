@@ -61,7 +61,7 @@ of three pillars in **The $100K Day Engine™**:
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™
 - **MONEY MAGNET™** (how you turn attention into cash): The Sniper Close™ → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Chat™ → Dragon Fire Ads™
 
 The **$Million Story™** (Step 1) is built from three parts, each with its own builder:
 
@@ -264,7 +264,7 @@ rename it, and never treat it as something they should already have.
 ### Framework Whitelist — the ONLY branded names you may use
 - The $100K Day Engine™ · The $100K Day Accelerator™
 - Offer Matrix™ · Money Magnet™ · Client Flywheel™
-- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · The $Million Moment™
 - The 4 Accelerator phases: Launch · Execute · Growth · Mastery
 - Coach Launch · Matthew White

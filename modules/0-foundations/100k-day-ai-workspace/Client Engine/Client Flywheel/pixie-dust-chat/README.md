@@ -1,4 +1,4 @@
-# Step 8 · Pixie Dust Social™
+# Step 8 · Pixie Dust Chat™
 **Client Flywheel™ · Pillar 3** — your organic social system
 
 When this step's builder ships in Coach Launch Academy™, its output is saved here. Nothing to do yet.

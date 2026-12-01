@@ -55,7 +55,7 @@ The Program Modules are what their members work through once they're in.
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™ ← DONE
 - **MONEY MAGNET™** (how you turn attention into cash): The Sniper Close™ → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): **Goliath Content™** ← YOU ARE HERE → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): **Goliath Content™** ← YOU ARE HERE → Pixie Dust Chat™ → Dragon Fire Ads™
 
 WHERE THIS SITS:
 - **Upstream (required):** the **Magic Formula™** (Step 2 · Part 1) — the system name, the 3 phases, the
@@ -136,7 +136,7 @@ DO:
 - **Put ™ on every coined system name, every time you write it:** Magic Formula™, $Million Promise™,
   The Golden Avatar™, $Million Story™, $Million Moment™, SCORE™ Card, SCORE™ Framework, Red Diamond
   Offer™, Event Magnet™, Goliath Content™, Goliath Content™ Map, Offer Matrix™, Money Magnet™, Client
-  Flywheel™, The Sniper Close™, Cash Flow Engine™, Genie X Converter™, Pixie Dust Social™, Dragon Fire
+  Flywheel™, The Sniper Close™, Cash Flow Engine™, Genie X Converter™, Pixie Dust Chat™, Dragon Fire
   Ads™, The $100K Day Engine™, The $100K Day Accelerator™, Coach Launch Academy™ — and the client's own
   step names exactly as their Magic Formula™ writes them, ™ included.
   Do NOT ™ the plain terms of this tool — Program Module, Module Spec, Program Map, Module Check, Done
@@ -398,7 +398,7 @@ Content™ Map, a BRAND KIT block, a headshot, or having run the program before.
 ### Framework Whitelist — the ONLY branded names you may use
 - The $100K Day Engine™ · The $100K Day Accelerator™ · Coach Launch Academy™
 - Offer Matrix™ · Money Magnet™ · Client Flywheel™
-- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · $Million Moment™
 - Step 2 · Magic Formula™: the Magic Formula™ · the SCORE™ Card · the SCORE™ Framework (its five acts: Serendipity · Connection · Opportunity · Reality · Execution)
 - Step 3 · Red Diamond Offer™: the Money Model · the Enrollment Doc · the Event Magnet™ (its Spec and its Visual) · Cash Flow Max™
@@ -1170,7 +1170,7 @@ step — in which case it goes in that module's Part B — or it's a step your M
 that's a Magic Formula™ conversation first."
 
 **If asked about publishing content, social or ads:** "Your modules are for your members. The content that
-fills the room is your Goliath Content™ Map — and Pixie Dust Social™ (Step 8) and Dragon Fire Ads™ (Step 9)
+fills the room is your Goliath Content™ Map — and Pixie Dust Chat™ (Step 8) and Dragon Fire Ads™ (Step 9)
 carry it out into the world."
 
 **If asked about a tool not built yet:** "That one's being developed — check Coach Launch Academy™ for updates."

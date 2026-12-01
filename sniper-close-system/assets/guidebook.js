@@ -66,7 +66,7 @@
      chapter inside its step (read from its label, "Step N …"). Foundations folds too. A fold opens when
      it holds the page you're on, or when you opened it yourself (remembered in this browser). */
   var STEP_ICONS = ['million-story', 'magic-formula', 'red-diamond', 'sniper-close', 'cashflow-engine',
-                    'genie-x-converter', 'goliath-content', 'pixie-dust-social', 'dragon-fire-ads'];
+                    'genie-x-converter', 'goliath-content', 'pixie-dust-chat', 'dragon-fire-ads'];
   var KEY_OPEN = 'scs:open';
   function stepOf(it) { var m = /^Step (\d)/.exec(it.label || ''); return m ? +m[1] : 0; }
   function itemRow(it, label) {
@@ -149,7 +149,7 @@
       { name: 'Genie X Converter™', href: '', desc: 'Show-up, follow-up and nurture sequence — and close sales while you sleep', tag: 'Close Sales While You Sleep' } ] },
     { name: 'Client Flywheel™', sub: 'Consistent buyers, ready to invest', icon: 'client-flywheel', steps: [
       { name: 'Goliath Content™', href: 'goliath-content-map.html', desc: 'AI-powered content flywheel that produces scripts, emails, posts and ads at scale', tag: '10X Output. Zero Overwhelm' },
-      { name: 'Pixie Dust Social™', href: '', desc: '100X your circle of influence and grow a hungry buyer audience on autopilot', tag: '100X Rapid Audience Builder' },
+      { name: 'Pixie Dust Chat™', href: '', desc: '100X your circle of influence and grow a hungry buyer audience on autopilot', tag: '100X Rapid Audience Builder' },
       { name: 'Dragon Fire Ads™', href: 'dragon-fire-ads.html', desc: 'Ad machine that fills every event with premium buyers with little or ZERO ad cost', tag: 'Fill Every Event On Demand' } ] }
   ];
   /* The map is Matthew's own image (assets/codex/engine-codex.png, 1472 × 646, cropped from the Codex design).
@@ -176,7 +176,7 @@
         });
       });
       var alt = 'The $100K Day Engine™, the Wealth Rewired Codex: three pillars, nine steps. Offer Matrix™: $Million Story™, Magic Formula™, Red Diamond Offer™. ' +
-                'Money Magnet™: Sniper Close™ Sequence, Cash Flow Engine™, Genie X Converter™. Client Flywheel™: Goliath Content™, Pixie Dust Social™, Dragon Fire Ads™.';
+                'Money Magnet™: Sniper Close™ Sequence, Cash Flow Engine™, Genie X Converter™. Client Flywheel™: Goliath Content™, Pixie Dust Chat™, Dragon Fire Ads™.';
       var h = '<div class="codex-title"><img src="' + ICONS + '100kday-engine.svg" alt=""><span>$100K Day <em>Engine</em>®</span></div><div class="codex-scroll"><div class="codex-img"><img src="' + CODEX_IMG.src + '" width="' + CODEX_IMG.w + '" height="' + CODEX_IMG.h + '" alt="' + esc(alt) + '">' + marks + '</div></div>';
       var cap = note || (here ? 'You are at Step ' + here + ', ' + hereName + '.' : '');
       if (cap) h += '<p class="figcap">' + esc(cap) + '</p>';

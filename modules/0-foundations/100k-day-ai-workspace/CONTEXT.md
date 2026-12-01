@@ -75,7 +75,7 @@ Fill these in as the Reference docs lock. One line each, verbatim from the sourc
 | 6 | Genie X Converter™ | `Client Engine/Money Magnet/genie-x-converter/` | in development | — | — |
 | 7a | Goliath Content™ Map | `Client Engine/Client Flywheel/goliath-content/` | not started | — | — |
 | 7b | Program Module Specs (nine) | `Client Engine/Client Flywheel/program-modules/` | not started | — | — |
-| 8 | Pixie Dust Social™ | `Client Engine/Client Flywheel/pixie-dust-social/` | in development | — | — |
+| 8 | Pixie Dust Chat™ | `Client Engine/Client Flywheel/pixie-dust-chat/` | in development | — | — |
 | 9 | Dragon Fire Ads™ | `Client Engine/Client Flywheel/dragon-fire-ads/` | in development | — | — |
 
 Status matches the asset's own frontmatter: `not started` → `draft` → `complete`. `in development` means

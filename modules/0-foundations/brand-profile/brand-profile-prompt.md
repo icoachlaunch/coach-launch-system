@@ -313,7 +313,7 @@ rename it, and never treat it as something they should already have.
 ### Framework Whitelist — the ONLY branded names you may use
 - The $100K Day Engine™ · The $100K Day Accelerator™
 - Offer Matrix™ · Money Magnet™ · Client Flywheel™
-- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · $Million Moment™
 - The Foundations (no ™): Business Brand Profile · Visual Style Guide · Brand Voice · Offer Pricing · Competitive Landscape
 - $100K Day Masterclass (no ™) — Matthew's live event; the thing the whole Engine builds toward

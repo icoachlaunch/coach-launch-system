@@ -27,7 +27,7 @@ them looking like one family. **Never mix in another set or style, never recolou
 | `cashflow-engine.svg` | Step 5 · Cash Flow Engine™ | cash-flow-engine |
 | `genie-x-converter.svg` | Step 6 · Genie X Converter™ | genie-x-converter (in development) |
 | `goliath-content.svg` | Step 7 · Goliath Content™ | goliath-content-map |
-| `pixie-dust-social.svg` | Step 8 · Pixie Dust Social™ | pixie-dust-social (in development) |
+| `pixie-dust-chat.svg` | Step 8 · Pixie Dust Chat™ | pixie-dust-chat (in development) |
 | `dragon-fire-ads.svg` | Step 9 · Dragon Fire Ads™ | dragon-fire-ads |
 
 Originals are in `../100K-day-formula-icons/` and `CLIENT ENGINE/Reference/system-icons/`.

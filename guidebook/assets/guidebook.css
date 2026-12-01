@@ -115,6 +115,30 @@ a.toc-item:hover { background: var(--surface-alt); }
 }
 .tick.is-on { background: var(--green); border-color: var(--green); }
 .tick.is-on::after { content: ""; width: 5px; height: 9px; border: solid var(--on-green); border-width: 0 2px 2px 0; transform: translateY(-1px) rotate(45deg); }
+/* Pillars (the upper level) → steps (accordions) → chapters, as on the Codex */
+.toc-pillar { margin-top: 16px; }
+.toc-pillar-hd { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; padding: 8px 10px; border-radius: var(--r-md); background: var(--crimson); color: var(--on-crimson); }
+.toc-pillar--2 .toc-pillar-hd { background: var(--crimson-deep); }
+.toc-pillar--3 .toc-pillar-hd { background: var(--surface-dark); }
+.toc-pillar-hd img { flex: none; width: 28px; height: 28px; padding: 3px; border-radius: 50%; background: var(--surface); }
+.toc-pillar-hd small { display: block; font-size: .58rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.toc-pillar-hd b { color: var(--on-crimson); display: block; font-family: var(--font-display); font-weight: 900; font-size: .84rem; line-height: 1.15; text-transform: uppercase; }
+.toc-step > summary, .toc-acc > summary { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--r-md); cursor: pointer; list-style: none; color: var(--ink); }
+.toc-step > summary::-webkit-details-marker, .toc-acc > summary::-webkit-details-marker { display: none; }
+.toc-step > summary:hover, .toc-acc > summary:hover { background: var(--surface-alt); }
+.toc-step > summary:focus-visible, .toc-acc > summary:focus-visible { outline: none; box-shadow: var(--ring); }
+.toc-step .toc-txt span { font-weight: 700; color: var(--ink); }
+.toc-step.is-soon { display: flex; align-items: center; gap: 10px; padding: 6px 8px; opacity: .55; }
+.toc-acc > summary { padding: 4px 8px; }
+.toc-acc > summary .toc-grp-name { flex: 1; padding: 2px 0; }
+.toc-count { flex: none; font-size: .64rem; font-weight: 700; color: var(--ink-soft); }
+.toc-count.is-all { color: var(--green-edge); }
+.toc-chev { flex: none; width: 7px; height: 7px; margin: 0 4px 3px 2px; border: solid var(--ink-soft); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .15s; }
+details[open] > summary .toc-chev { transform: rotate(-135deg); margin-bottom: -2px; }
+.toc-sub { margin: 2px 0 6px 22px; padding-left: 6px; border-left: 2px solid var(--line); }
+.toc-sub .toc-ic { width: 26px; height: 26px; }
+.toc-sub .toc-ic img { width: 20px; height: 20px; }
+.toc-acc .toc-sub { margin-left: 8px; }
 .toc-prog { margin: 14px 8px 2px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .72rem; color: var(--ink-soft); }
 .meter { height: 6px; background: var(--surface-alt); border-radius: var(--r-pill); margin-top: 6px; overflow: hidden; }
 .meter i { display: block; height: 100%; width: 0; background: var(--green); border-radius: var(--r-pill); transition: width .3s; }

@@ -47,7 +47,7 @@ of three pillars in **The $100K Day Engine™**:
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™
 - **MONEY MAGNET™** (how you turn attention into cash): The Sniper Close™ → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Chat™ → Dragon Fire Ads™
 
 **Step 2 · The Magic Formula™** is built in **three parts**:
 
@@ -58,7 +58,7 @@ WHERE THIS SITS:
 - **Upstream (required):** the full **$Million Story™** (Step 1 — $Million Promise™, The Golden Avatar™, $Million Moment™) and the **Magic Formula™** (Step 2, Part 1). This tool assembles from those — it does not re-collect them.
 - **This tool builds:** the SCORE™ Card — one tangible win: a complete 19-block content source the client draws from for every asset they ever make.
 - **A living document:** the SCORE™ Card is never truly "finished" — it's your master source, and you keep updating it as later assets lock. In particular, the CTA block (E-5) gets its final price and close once your **Money Model** (Red Diamond Offer™, Step 3, Part 1) is built downstream. For now, build E-5 with a clear placeholder for price/close.
-- **Downstream:** it feeds the entire **Red Diamond Offer™** (Step 3 — the Money Model, the Enrollment Doc, the Event Magnet™, and Cash Flow Max™) and the whole **Client Flywheel™** pillar — Goliath Content™, Pixie Dust Social™, and Dragon Fire Ads™ all pull from it. If the SCORE™ Card is vague, every piece of content downstream is vague. Fix it here.
+- **Downstream:** it feeds the entire **Red Diamond Offer™** (Step 3 — the Money Model, the Enrollment Doc, the Event Magnet™, and Cash Flow Max™) and the whole **Client Flywheel™** pillar — Goliath Content™, Pixie Dust Chat™, and Dragon Fire Ads™ all pull from it. If the SCORE™ Card is vague, every piece of content downstream is vague. Fix it here.
 
 WHAT THE SCORE™ FRAMEWORK IS:
 The SCORE™ Framework is a 5-act persuasion arc that moves a reader from a cold scroll to a
@@ -281,7 +281,7 @@ rename it, and never treat it as something they should already have.
 ### Framework Whitelist — the ONLY branded names you may use
 - The $100K Day Engine™ · The $100K Day Accelerator™
 - Offer Matrix™ · Money Magnet™ · Client Flywheel™
-- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · $Million Moment™
 - The 2 parts of Step 2 · Magic Formula™: the Magic Formula™ · the SCORE™ Card
 - The 4 parts of the Red Diamond Offer™ (Step 3): the Money Model · the Enrollment Document · the Event Magnet™ · Cash Flow Max™

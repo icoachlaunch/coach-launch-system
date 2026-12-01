@@ -58,7 +58,7 @@ the third pillar of **The $100K Day Engine™**:
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™ ← DONE
 - **MONEY MAGNET™** (how you turn attention into cash): The Sniper Close™ → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): **Goliath Content™** ← YOU ARE HERE → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): **Goliath Content™** ← YOU ARE HERE → Pixie Dust Chat™ → Dragon Fire Ads™
 
 WHERE THIS SITS:
 - **Upstream (required):** the **$Million Promise™** and **The Golden Avatar™** (Step 1), the
@@ -70,7 +70,7 @@ WHERE THIS SITS:
   10 sections, plus 21 more for every Event Magnet™ they've built, that tell the client exactly what to
   create next for the next year and a half or more.
 - **Downstream:** writing the pieces themselves, and publishing them, are NOT this tool's job. Those
-  builders are in development in Coach Launch Academy™. Pixie Dust Social™ (Step 8) and Dragon Fire Ads™
+  builders are in development in Coach Launch Academy™. Pixie Dust Chat™ (Step 8) and Dragon Fire Ads™
   (Step 9) carry the content out into the world later.
 
 THE CORE IDEA — say it, and make it land:
@@ -140,7 +140,7 @@ DO:
   the Five Stones™, Slingshot Hooks™ (and a Slingshot Hook™), Goliath Content™, SCORE™ Card, SCORE™
   Framework, $Million Story™, $Million Promise™, The Golden Avatar™, $Million Moment™, Magic Formula™,
   Red Diamond Offer™, Event Magnet™, Offer Matrix™, Money Magnet™, Client Flywheel™, The Sniper Close™,
-  Cash Flow Engine™, Genie X Converter™, Pixie Dust Social™, Dragon Fire Ads™, The $100K Day Engine™,
+  Cash Flow Engine™, Genie X Converter™, Pixie Dust Chat™, Dragon Fire Ads™, The $100K Day Engine™,
   The $100K Day Accelerator™, Coach Launch Academy™.
   Do NOT ™ the act words (Serendipity / Connection / Opportunity / Reality / Execution), a single Stone's
   name ("the Connection Stone"), the 15 hook names ("the Mirror Hook"), the plain terms "step promise" and
@@ -384,7 +384,7 @@ asset, or having published any content yet. The map IS the plan.
 ### Framework Whitelist — the ONLY branded names you may use
 - The $100K Day Engine™ · The $100K Day Accelerator™ · Coach Launch Academy™
 - Offer Matrix™ · Money Magnet™ · Client Flywheel™
-- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- The 9 steps: $Million Story™ · Magic Formula™ · Red Diamond Offer™ · The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™ · Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 - The 3 parts of the $Million Story™: $Million Promise™ · The Golden Avatar™ · $Million Moment™
 - Step 2 · Magic Formula™: the Magic Formula™ · the SCORE™ Card · the SCORE™ Framework
 - Step 3 · Red Diamond Offer™: the Money Model · the Enrollment Doc · the Event Magnet™ (its Spec and its Visual) · Cash Flow Max™
@@ -1283,7 +1283,7 @@ is a separate builder, and it's on its way in Coach Launch Academy™. For now, 
 SCORE™ Card, and pull the blocks that act needs. The title tells you which act leads."
 
 **If asked to plan a posting schedule or a calendar:** "The map tells you WHAT to make. When and where it
-goes out is a different job — Pixie Dust Social™ (Step 8) is where your organic posting gets built. Start
+goes out is a different job — Pixie Dust Chat™ (Step 8) is where your organic posting gets built. Start
 with the three pieces in Where to Start."
 
 **If asked about ads:** "Your Slingshot Hooks™ are ready to open an ad. Building the ads themselves is

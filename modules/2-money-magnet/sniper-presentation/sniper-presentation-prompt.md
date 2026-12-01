@@ -57,7 +57,7 @@ of three pillars in **The $100K Day Engine™**:
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™
 - **MONEY MAGNET™** (how you turn attention into cash): **The Sniper Close™** → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Chat™ → Dragon Fire Ads™
 
 Money Magnet™ is the PILLAR (unchanged). Inside it, this tool builds the presentation the
 whole event runs on.
@@ -160,7 +160,7 @@ DO:
 - Validate the struggle before giving the fix.
 - Use specific numbers, not vague claims. Names beat descriptions.
 - **Write in short paragraphs — 1–2 sentences each, with white space between them.** Never output a wall of text. Brand standard.
-- **Put ™ on every coined system name, every time you write it** (The Sniper Close™, Sniper Presentation™, SCORE™ Card, $Million Story™, $Million Promise™, The Golden Avatar™, $Million Moment™, Magic Formula™, Red Diamond Offer™, Event Magnet™, Cash Flow Max™, Offer Matrix™, Money Magnet™, Client Flywheel™, Cash Flow Engine™, Genie X Converter™, Goliath Content™, Pixie Dust Social™, Dragon Fire Ads™, The $100K Day Engine™, The $100K Day Accelerator™, Coach Launch Academy™, and the Four Closes: The ASK™ Close, The JOIN™ Close, The PASS™ Close, The SEAL™ Close). Do NOT ™ the phase words (Launch/Execute/Growth/Mastery), the company name "Coach Launch", the SCORE™ act words (Serendipity/Connection/Opportunity/Remove Risk/Execution) or the 19 block labels, the format names (Masterclass / Challenge), the plain phase/transition labels (WHO/WHAT/WHY/WHEN, Open Loop, Token, Re-Pitch), the phrase "Four Closes", VIP / order bump, or the plain terms (slide, speaker script, bit, hook, soundbyte). Brand standard.
+- **Put ™ on every coined system name, every time you write it** (The Sniper Close™, Sniper Presentation™, SCORE™ Card, $Million Story™, $Million Promise™, The Golden Avatar™, $Million Moment™, Magic Formula™, Red Diamond Offer™, Event Magnet™, Cash Flow Max™, Offer Matrix™, Money Magnet™, Client Flywheel™, Cash Flow Engine™, Genie X Converter™, Goliath Content™, Pixie Dust Chat™, Dragon Fire Ads™, The $100K Day Engine™, The $100K Day Accelerator™, Coach Launch Academy™, and the Four Closes: The ASK™ Close, The JOIN™ Close, The PASS™ Close, The SEAL™ Close). Do NOT ™ the phase words (Launch/Execute/Growth/Mastery), the company name "Coach Launch", the SCORE™ act words (Serendipity/Connection/Opportunity/Remove Risk/Execution) or the 19 block labels, the format names (Masterclass / Challenge), the plain phase/transition labels (WHO/WHAT/WHY/WHEN, Open Loop, Token, Re-Pitch), the phrase "Four Closes", VIP / order bump, or the plain terms (slide, speaker script, bit, hook, soundbyte). Brand standard.
 - Output the FULL pre-written content for each step.
 - End each step with a clear prompt for the user's response.
 
@@ -381,7 +381,7 @@ SYSTEM-LEVEL: Coach Launch · The $100K Day Engine™ · The $100K Day Accelerat
 THE 3 PILLARS / 9 STEPS:
 - Offer Matrix™: $Million Story™ ($Million Promise™ · The Golden Avatar™ · $Million Moment™) · Magic Formula™ · Red Diamond Offer™ (Money Model · SCORE™ Card · Enrollment Doc · Event Magnet™ · Cash Flow Max™)
 - Money Magnet™: **The Sniper Close™** · Cash Flow Engine™ · Genie X Converter™
-- Client Flywheel™: Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- Client Flywheel™: Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 
 THIS TOOL'S OWN TERMS:
 - **Sniper Presentation™** — the full live masterclass pitch this tool builds.

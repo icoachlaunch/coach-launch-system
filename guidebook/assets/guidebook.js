@@ -50,6 +50,10 @@
     });
     var n = counted.filter(function (it) { return d.indexOf(it.slug) > -1; }).length;
     $$('[data-done-count]').forEach(function (el) { el.textContent = n + ' of ' + counted.length + ' done'; });
+    $$('[data-count]').forEach(function (el) {
+      var s = el.getAttribute('data-count').split(' ').filter(Boolean), k = s.filter(function (x) { return d.indexOf(x) > -1; }).length;
+      el.textContent = k + '/' + s.length; el.classList.toggle('is-all', s.length > 0 && k === s.length);
+    });
     $$('.meter i').forEach(function (el) { el.style.width = (counted.length ? (n / counted.length) * 100 : 0) + '%'; });
   }
 
@@ -58,25 +62,66 @@
     if (it.icon) return '<span class="toc-ic"><img src="' + ICONS + it.icon + '.svg" alt=""></span>';
     return '<span class="toc-ic"><i>' + esc(it.num || '→') + '</i></span>';
   }
+  /* The contents follows the Codex: pillars on top, the nine steps under them as accordions, and each
+     chapter inside its step (read from its label, "Step N …"). Foundations folds too. A fold opens when
+     it holds the page you're on, or when you opened it yourself (remembered in this browser). */
+  var STEP_ICONS = ['million-story', 'magic-formula', 'red-diamond', 'sniper-close', 'cashflow-engine',
+                    'genie-x-converter', 'goliath-content', 'pixie-dust-chat', 'dragon-fire-ads'];
+  var KEY_OPEN = 'clg:open';
+  function stepOf(it) { var m = /^Step (\d)/.exec(it.label || ''); return m ? +m[1] : 0; }
+  function itemRow(it, label) {
+    var inner = iconHtml(it) + '<span class="toc-txt">' + (label ? '<small>' + esc(label) + '</small>' : '') + '<span>' + esc(it.title) + '</span></span>';
+    if (it.status === 'live') {
+      return '<div class="toc-row"><a class="toc-item' + (it.slug === HERE ? ' is-here' : '') + '" href="' + it.slug + '.html"' + (it.slug === HERE ? ' aria-current="page"' : '') + '>' + inner + '</a>' +
+             '<button class="tick" type="button" data-slug="' + it.slug + '" aria-label="Mark ' + esc(it.title) + ' done" aria-pressed="false"></button></div>';
+    }
+    return '<div class="toc-item is-soon" aria-disabled="true">' + inner + '<span class="toc-tag">' + (it.status === 'later' ? 'In dev' : 'Soon') + '</span></div>';
+  }
+  function fold(key, cls, head, items, rows) {
+    var live = items.filter(function (it) { return it.status === 'live'; });
+    var open = items.some(function (it) { return it.slug === HERE; }) || load(KEY_OPEN, []).indexOf(key) > -1;
+    return '<details class="' + cls + '" data-fold="' + key + '"' + (open ? ' open' : '') + '><summary>' + head +
+           '<span class="toc-count" data-count="' + live.map(function (it) { return it.slug; }).join(' ') + '"></span><span class="toc-chev" aria-hidden="true"></span></summary>' +
+           '<div class="toc-sub">' + rows + '</div></details>';
+  }
   function renderToc() {
     var nav = $('#toc'); if (!nav) return;
     var h = '<div class="toc-hd"><b>Contents</b><span data-done-count></span></div>';
     h += '<a class="toc-home' + (HERE === 'home' ? ' is-here' : '') + '" href="index.html"><span class="toc-ic"><img src="' + ICONS + '100kday-engine.svg" alt=""></span>Guidebook home</a>';
     G.groups.forEach(function (g) {
-      h += '<div class="toc-grp"><div class="toc-grp-name">' + esc(g.name) + '</div>';
-      g.items.forEach(function (it) {
-        var inner = iconHtml(it) + '<span class="toc-txt"><small>' + esc(it.label) + '</small><span>' + esc(it.title) + '</span></span>';
-        if (it.status === 'live') {
-          h += '<div class="toc-row"><a class="toc-item' + (it.slug === HERE ? ' is-here' : '') + '" href="' + it.slug + '.html"' + (it.slug === HERE ? ' aria-current="page"' : '') + '>' + inner + '</a>' +
-               '<button class="tick" type="button" data-slug="' + it.slug + '" aria-label="Mark ' + esc(it.title) + ' done" aria-pressed="false"></button></div>';
-        } else {
-          h += '<div class="toc-item is-soon" aria-disabled="true">' + inner + '<span class="toc-tag">' + (it.status === 'later' ? 'In dev' : 'Soon') + '</span></div>';
-        }
-      });
-      h += '</div>';
+      if (g.pillar) {
+        var p = CODEX[g.pillar - 1];
+        h += '<div class="toc-pillar toc-pillar--' + g.pillar + '"><div class="toc-pillar-hd">' + (g.icon ? '<img src="' + ICONS + g.icon + '.svg" alt="">' : '') +
+             '<span><small>Pillar ' + g.pillar + '</small><b>' + esc(g.name) + '</b></span></div>';
+        p.steps.forEach(function (s, i) {
+          var n = (g.pillar - 1) * 3 + i + 1;
+          var its = g.items.filter(function (it) { return stepOf(it) === n; });
+          var head = '<span class="toc-ic"><img src="' + ICONS + STEP_ICONS[n - 1] + '.svg" alt=""></span><span class="toc-txt"><small>Step ' + n + '</small><span>' + esc(s.name) + '</span></span>';
+          if (!its.some(function (it) { return it.status === 'live'; })) {
+            h += '<div class="toc-step is-soon" aria-disabled="true">' + head + '<span class="toc-tag">In dev</span></div>';
+            return;
+          }
+          h += fold('step-' + n, 'toc-step', head, its, its.map(function (it) {
+            return itemRow(it, (it.label || '').replace(/^Step \d\s*(·\s*)?/, ''));
+          }).join(''));
+        });
+        h += '</div>';
+      } else if (g.accordion) {
+        h += '<div class="toc-grp">' + fold('grp-' + g.name.toLowerCase().replace(/[^a-z]+/g, '-'), 'toc-acc',
+             '<span class="toc-grp-name">' + esc(g.name) + '</span>', g.items, g.items.map(function (it) { return itemRow(it, it.label); }).join('')) + '</div>';
+      } else {
+        h += '<div class="toc-grp"><div class="toc-grp-name">' + esc(g.name) + '</div>' + g.items.map(function (it) { return itemRow(it, it.label); }).join('') + '</div>';
+      }
     });
     h += '<div class="toc-prog">Your progress<div class="meter"><i></i></div></div>';
     nav.innerHTML = h;
+    $$('details[data-fold]', nav).forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        var k = d.getAttribute('data-fold'), o = load(KEY_OPEN, []).filter(function (x) { return x !== k; });
+        if (d.open) o.push(k);
+        save(KEY_OPEN, o);
+      });
+    });
     nav.addEventListener('click', function (e) {
       var t = e.target.closest('.tick');
       if (!t) return;
@@ -104,7 +149,7 @@
       { name: 'Genie X Converter™', href: '', desc: 'Show-up, follow-up and nurture sequence — and close sales while you sleep', tag: 'Close Sales While You Sleep' } ] },
     { name: 'Client Flywheel™', sub: 'Consistent buyers, ready to invest', icon: 'client-flywheel', steps: [
       { name: 'Goliath Content™', href: 'goliath-content-map.html', desc: 'AI-powered content flywheel that produces scripts, emails, posts and ads at scale', tag: '10X Output. Zero Overwhelm' },
-      { name: 'Pixie Dust Social™', href: '', desc: '100X your circle of influence and grow a hungry buyer audience on autopilot', tag: '100X Rapid Audience Builder' },
+      { name: 'Pixie Dust Chat™', href: '', desc: '100X your circle of influence and grow a hungry buyer audience on autopilot', tag: '100X Rapid Audience Builder' },
       { name: 'Dragon Fire Ads™', href: 'dragon-fire-ads.html', desc: 'Ad machine that fills every event with premium buyers with little or ZERO ad cost', tag: 'Fill Every Event On Demand' } ] }
   ];
   /* The map is Matthew's own image (assets/codex/engine-codex.png, 1472 × 646, cropped from the Codex design).
@@ -131,7 +176,7 @@
         });
       });
       var alt = 'The $100K Day Engine™, the Wealth Rewired Codex: three pillars, nine steps. Offer Matrix™: $Million Story™, Magic Formula™, Red Diamond Offer™. ' +
-                'Money Magnet™: Sniper Close™ Sequence, Cash Flow Engine™, Genie X Converter™. Client Flywheel™: Goliath Content™, Pixie Dust Social™, Dragon Fire Ads™.';
+                'Money Magnet™: Sniper Close™ Sequence, Cash Flow Engine™, Genie X Converter™. Client Flywheel™: Goliath Content™, Pixie Dust Chat™, Dragon Fire Ads™.';
       var h = '<div class="codex-title"><img src="' + ICONS + '100kday-engine.svg" alt=""><span>$100K Day <em>Engine</em>®</span></div><div class="codex-scroll"><div class="codex-img"><img src="' + CODEX_IMG.src + '" width="' + CODEX_IMG.w + '" height="' + CODEX_IMG.h + '" alt="' + esc(alt) + '">' + marks + '</div></div>';
       var cap = note || (here ? 'You are at Step ' + here + ', ' + hereName + '.' : '');
       if (cap) h += '<p class="figcap">' + esc(cap) + '</p>';

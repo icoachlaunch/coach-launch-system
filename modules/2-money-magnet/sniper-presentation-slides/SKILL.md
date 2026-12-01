@@ -73,7 +73,7 @@ second of three pillars in **The $100K Day Engine™**:
 
 - **OFFER MATRIX™** (what you sell): $Million Story™ → Magic Formula™ → Red Diamond Offer™
 - **MONEY MAGNET™** (how you turn attention into cash): **The Sniper Close™** → Cash Flow Engine™ → Genie X Converter™
-- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Social™ → Dragon Fire Ads™
+- **CLIENT FLYWHEEL™** (how you fill the room): Goliath Content™ → Pixie Dust Chat™ → Dragon Fire Ads™
 
 Step 4 runs in three parts. **Part 1** decides which close to run. **Part 2** writes the
 Sniper Presentation™ Script. **Part 3 — this tool** — turns that Script into slides.
@@ -367,7 +367,7 @@ SYSTEM-LEVEL: Coach Launch · The $100K Day Engine™ · The $100K Day Accelerat
 THE 3 PILLARS / 9 STEPS:
 - Offer Matrix™: $Million Story™ ($Million Promise™ · The Golden Avatar™ · $Million Moment™) · Magic Formula™ · Red Diamond Offer™ (Money Model · SCORE™ Card · Enrollment Doc · Event Magnet™ · Cash Flow Max™)
 - Money Magnet™: The Sniper Close™ · Cash Flow Engine™ · Genie X Converter™
-- Client Flywheel™: Goliath Content™ · Pixie Dust Social™ · Dragon Fire Ads™
+- Client Flywheel™: Goliath Content™ · Pixie Dust Chat™ · Dragon Fire Ads™
 
 THIS TOOL'S OWN TERMS:
 - **Sniper Presentation™ Slides** — this tool (the builder + the mold library + the Slide Viewer).

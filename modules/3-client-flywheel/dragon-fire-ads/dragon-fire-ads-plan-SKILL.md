@@ -1,11 +1,11 @@
 ---
 name: cl-dragon-fire-ads-plan
-description: "Dragon Fire Ads™ Plan — builds a business's Ad System Map, the roadmap every other ad skill reads: the 19-ad pack across four stages (Attract 4 · Engage 7 — the paid Pixie Dust Social™ layers — and Convert 5 · Motivate 3 — Dragon Fire Ads™), which Goliath Content™ Map rows feed each ad, what the business records, the 14-day calendar with the budget weighted into the last 7 days and the stage floors, objectives, audiences, KPIs and the 7-day Engage rotation. For Coach Launch or a client; re-run each cycle to roll the calendar, the reminder date and the Engage content forward. Always asks Guided or Fast. Use whenever someone wants an ad plan, ad roadmap, ad calendar, budget split, targeting, 'what ads do we need' or to set up Dragon Fire Ads™ or paid Pixie Dust Social™ — even if they just say \"plan [client]'s ads\"."
+description: "Dragon Fire Ads™ Plan — builds a business's Ad System Map, the roadmap every other ad skill reads: the 19-ad pack across four stages (Attract 4 · Engage 7 — the paid Pixie Dust Chat™ layers — and Convert 5 · Motivate 3 — Dragon Fire Ads™), which Goliath Content™ Map rows feed each ad, what the business records, the 14-day calendar with the budget weighted into the last 7 days and the stage floors, objectives, audiences, KPIs and the 7-day Engage rotation. For Coach Launch or a client; re-run each cycle to roll the calendar, the reminder date and the Engage content forward. Always asks Guided or Fast. Use whenever someone wants an ad plan, ad roadmap, ad calendar, budget split, targeting, 'what ads do we need' or to set up Dragon Fire Ads™ or paid Pixie Dust Chat™ — even if they just say \"plan [client]'s ads\"."
 ---
 
 # Dragon Fire Ads™ Plan — the Ad System Map
 
-Coach Launch · The $100K Day Engine™ · Client Flywheel™ · Steps 8–9 · Pixie Dust Social™ + Dragon Fire Ads™
+Coach Launch · The $100K Day Engine™ · Client Flywheel™ · Steps 8–9 · Pixie Dust Chat™ + Dragon Fire Ads™
 
 This is the first skill of the ad system. It doesn't write ads. It decides **which ads exist, where each one
 comes from, when it runs, who sees it, what it costs and what to watch**, so every later skill (copy, statics,
@@ -14,12 +14,12 @@ built one stage at a time, so no business is ever overwhelmed.
 
 | # | Stage | System | Slots | Job |
 |---|---|---|---|---|
-| 1 | **Attract** | Pixie Dust Social™ (paid) | 4 | Awareness — educational, speaks to the avatar, builds the warm audiences |
-| 2 | **Engage** | Pixie Dust Social™ (paid) | 7 | Retarget the circle of influence — one piece a day, refreshed every 7 days |
+| 1 | **Attract** | Pixie Dust Chat™ (paid) | 4 | Awareness — educational, speaks to the avatar, builds the warm audiences |
+| 2 | **Engage** | Pixie Dust Chat™ (paid) | 7 | Retarget the circle of influence — one piece a day, refreshed every 7 days |
 | 3 | **Convert** | Dragon Fire Ads™ | 5 | Fill the virtual event — registrations or ticket sales |
 | 4 | **Motivate** | Dragon Fire Ads™ | 3 | Retarget registration-page visitors in the last 7 days — remind, motivate, get them there live |
 
-The method is Coach Launch's own and the one it teaches (the Pixie Dust Social™ Cheat Sheet and the Dragon Fire
+The method is Coach Launch's own and the one it teaches (the Pixie Dust Chat™ Cheat Sheet and the Dragon Fire
 Ads Formula): virtual events run fortnightly (sometimes monthly), Convert never runs more than 14 days out, and
 the budget is weighted into the last 7 days.
 

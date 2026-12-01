@@ -30,7 +30,7 @@ Client Engine/
 └── Client Flywheel/     Pillar 3 · Steps 7–9 · traffic and marketing
     ├── goliath-content/               Step 7 · the Goliath Content™ Map — your 210-title content plan
     ├── program-modules/               Step 7 · the nine Program Modules — one per Magic Formula™ step
-    ├── pixie-dust-social/             Step 8 · organic social system (in development)
+    ├── pixie-dust-chat/             Step 8 · organic social system (in development)
     └── dragon-fire-ads/               Step 9 · paid traffic system (in development)
 ```
 
