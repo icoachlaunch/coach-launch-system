@@ -50,7 +50,7 @@ window.CL_GUIDE = {
       { slug: 'sniper-presentation-slides', label: 'Step 4 · Part 3', title: 'The Sniper Presentation™ Slides', icon: 'sniper-presentation-slides',      status: 'live', tool: 'skill' },
       { slug: 'cash-flow-engine',           label: 'Step 5 · Part 1',             title: 'Cash Flow Engine™',                icon: 'cashflow-engine',   status: 'live', tool: 'skill' },
       { slug: 'video-scripts',              label: 'Step 5 · Part 2', title: 'Your Funnel Video Scripts',        icon: 'video-scripts',     status: 'live', tool: 'skill' },
-      { slug: 'genie-x-converter',          label: 'Step 6',               title: 'Genie X Converter™',               icon: 'genie-x-converter', status: 'later' }
+      { slug: 'genie-x-converter',          label: 'Step 6',               title: 'Genie X Converter™',               icon: 'genie-x-converter', status: 'live' }
     ]},
     { name: 'Client Flywheel™', pillar: 3, icon: 'client-flywheel', blurb: 'Pillar 3 · Steps 7–9 · fill the machine.', items: [
       { slug: 'goliath-content-map', label: 'Step 7', title: 'The Goliath Content™ Map', icon: 'goliath-content',   status: 'live' },

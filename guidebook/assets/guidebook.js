@@ -146,7 +146,7 @@
     { name: 'Money Magnet™', sub: 'Where the money gets made', icon: 'money-magnet', steps: [
       { name: 'Sniper Close™ Sequence', href: 'the-closes.html', desc: 'Zero pressure closing sequence so precise — your audience closes themselves', tag: 'Audience Closes Themselves' },
       { name: 'Cash Flow Engine™', href: 'cash-flow-engine.html', desc: 'Instant cashflow — collect revenue from registrations before the event even starts', tag: 'Cash Flow From Your Funnel' },
-      { name: 'Genie X Converter™', href: '', desc: 'Show-up, follow-up and nurture sequence — and close sales while you sleep', tag: 'Close Sales While You Sleep' } ] },
+      { name: 'Genie X Converter™', href: 'genie-x-converter.html', desc: 'Show-up, follow-up and nurture sequence — and close sales while you sleep', tag: 'Close Sales While You Sleep' } ] },
     { name: 'Client Flywheel™', sub: 'Consistent buyers, ready to invest', icon: 'client-flywheel', steps: [
       { name: 'Goliath Content™', href: 'goliath-content-map.html', desc: 'AI-powered content flywheel that produces scripts, emails, posts and ads at scale', tag: '10X Output. Zero Overwhelm' },
       { name: 'Pixie Dust Chat™', href: '', desc: '100X your circle of influence and grow a hungry buyer audience on autopilot', tag: '100X Rapid Audience Builder' },

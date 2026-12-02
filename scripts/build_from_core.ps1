@@ -10,7 +10,8 @@ $ErrorActionPreference = 'Stop'
 $enc  = [Text.UTF8Encoding]::new($false)
 $root = Split-Path -Parent $PSScriptRoot                       # ...\cl-engine-builder-prompts
 $skills = Join-Path (Split-Path -Parent (Split-Path -Parent $root)) 'skills'
-$map = @{ 'event-magnet' = @{ dir = 'modules\1-offer-matrix\event-magnet'; skill = 'cl-event-magnet-builder' } }
+$map = @{ 'event-magnet'      = @{ dir = 'modules\1-offer-matrix\event-magnet';      skill = 'cl-event-magnet-builder' }
+          'genie-x-converter' = @{ dir = 'modules\2-money-magnet\genie-x-converter'; skill = 'cl-geniex-event-emails' } }
 if (-not $map.ContainsKey($Module)) { throw "No core set up for '$Module'. Add it to `$map." }
 $mdir = Join-Path $root $map[$Module].dir
 $sdir = Join-Path $skills $map[$Module].skill
