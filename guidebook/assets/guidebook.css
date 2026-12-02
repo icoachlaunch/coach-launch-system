@@ -96,7 +96,7 @@ a.btn--ghost { color: var(--ink); }
 .toc-grp-name { font-family: var(--font-display); font-size: .66rem; font-weight: 800; letter-spacing: var(--track-eyebrow); text-transform: uppercase; color: var(--green-edge); padding: 6px 8px 4px; }
 .toc-item { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--r-md); text-decoration: none; color: var(--slate); }
 a.toc-item:hover { background: var(--surface-alt); }
-.toc-item.is-here { background: var(--surface-alt); box-shadow: inset 3px 0 0 var(--green); }
+.toc-item.is-here { background: var(--surface-alt); }
 .toc-item.is-soon { opacity: .55; cursor: default; }
 .toc-row { position: relative; }
 .toc-row .toc-item { padding-right: 36px; }
