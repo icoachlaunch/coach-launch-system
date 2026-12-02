@@ -155,10 +155,13 @@
   /* The map is Matthew's own image (assets/codex/engine-codex.png, 1472 × 646, cropped from the Codex design).
      BOX = each step's card on that image, in its pixels [x, y, w, h], steps 1–9. A link sits over every built
      step, and a "You are here" ring over the page's own step. Re-crop the image → re-measure these. */
-  var CODEX_IMG = { src: 'assets/codex/engine-codex.png', w: 1472, h: 646 };
-  var BOX = [[100, 133, 440, 152], [100, 295, 440, 152], [100, 455, 440, 152],
-             [546, 128, 440, 154], [546, 288, 440, 154], [546, 450, 440, 152],
-             [990, 128, 442, 154], [990, 288, 442, 154], [990, 450, 442, 152]];
+  /* 2026-12-02: now the full design (header, promise banner, Codex, CTA bar), 1560 x 1260:
+     assets/codex/engine-codex-full.png. The old crop sat at (44, 394) inside it, so each box is the old one + that. */
+  var CODEX_IMG = { src: 'assets/codex/engine-codex-full.png', w: 1560, h: 1260 };
+  var BOX = [[144, 527, 440, 152], [144, 689, 440, 152], [144, 849, 440, 152],
+             [590, 522, 440, 154], [590, 682, 440, 154], [590, 844, 440, 152],
+             [1034, 522, 442, 154], [1034, 682, 442, 154], [1034, 844, 442, 152]];
+  var CTA_BOX = [1143, 1120, 333, 63], CTA_HREF = 'https://go.coachlaunch.com/dfy-offer';
   function pos(b) {
     return 'left:' + (b[0] / CODEX_IMG.w * 100).toFixed(2) + '%;top:' + (b[1] / CODEX_IMG.h * 100).toFixed(2) +
            '%;width:' + (b[2] / CODEX_IMG.w * 100).toFixed(2) + '%;height:' + (b[3] / CODEX_IMG.h * 100).toFixed(2) + '%';
@@ -177,7 +180,8 @@
       });
       var alt = 'The $100K Day Engine™, the Wealth Rewired Codex: three pillars, nine steps. Offer Matrix™: $Million Story™, Magic Formula™, Red Diamond Offer™. ' +
                 'Money Magnet™: Sniper Close™ Sequence, Cash Flow Engine™, Genie X Converter™. Client Flywheel™: Goliath Content™, Pixie Dust Chat™, Dragon Fire Ads™.';
-      var h = '<div class="codex-title"><img src="' + ICONS + '100kday-engine.svg" alt=""><span>$100K Day <em>Engine</em>®</span></div><div class="codex-scroll"><div class="codex-img"><img src="' + CODEX_IMG.src + '" width="' + CODEX_IMG.w + '" height="' + CODEX_IMG.h + '" alt="' + esc(alt) + '">' + marks + '</div></div>';
+      marks += '<a class="codex-hit" href="' + CTA_HREF + '" target="_blank" rel="noopener" style="' + pos(CTA_BOX) + '" aria-label="Get Started Now"></a>';
+      var h = '<div class="codex-scroll"><div class="codex-img"><img src="' + CODEX_IMG.src + '" width="' + CODEX_IMG.w + '" height="' + CODEX_IMG.h + '" alt="' + esc(alt) + '">' + marks + '</div></div>';
       var cap = note || (here ? 'You are at Step ' + here + ', ' + hereName + '.' : '');
       if (cap) h += '<p class="figcap">' + esc(cap) + '</p>';
       box.className = 'codex';

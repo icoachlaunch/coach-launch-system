@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coach Launch — How to Build Your Pixie Dust Chat™</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/coach-launch-guide.css">
+<style>
+  .subhead { font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:var(--cl-black); margin:1.6rem 0 .5rem; }
+  .formula-box { font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:var(--cl-black); background:var(--cl-crimson-soft); border:1px dashed var(--cl-crimson); border-radius:var(--radius); padding:1.1rem 1.3rem; margin:1.4rem 0; text-align:center; line-height:1.6; }
+  .formula-box .v { color:var(--cl-crimson); }
+  .mistake { border:1px solid var(--border); border-left:4px solid #e08600; border-radius:var(--radius); padding:1.2rem 1.4rem; margin:1.4rem 0; background:var(--bg-panel); box-shadow:var(--shadow-sm); }
+  .mistake h4 { color:#b56b00; text-transform:none; letter-spacing:0; font-size:1.1rem; margin:0 0 .5rem; }
+  .mistake .fix { margin-top:.7rem; }
+  .mistake .fix b { color:#178048; }
+  .story-eg { border:1px solid var(--border); border-left:4px solid var(--cl-crimson); border-radius:var(--radius); padding:1.3rem 1.5rem; margin:1.4rem 0; background:var(--bg-panel); box-shadow:var(--shadow-sm); }
+  .story-eg p { margin:.55rem 0; }
+  .story-eg .land { font-family:var(--font-display); font-weight:700; color:var(--cl-black); }
+  .acthead { display:flex; align-items:baseline; gap:.6rem; flex-wrap:wrap; margin:.2rem 0 .6rem; }
+  .acthead .letter { font-family:var(--font-display); font-weight:800; color:#fff; background:var(--cl-crimson); border-radius:8px; padding:.1em .5em; font-size:1rem; line-height:1.2; }
+  .acthead .cnt { font-family:var(--font-display); font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--cl-mid); border:1px solid var(--border); border-radius:999px; padding:.2rem .6rem; }
+  /* hook cards */
+  .hooks { display:grid; grid-template-columns:1fr; gap:.9rem; margin:1.1rem 0 1.4rem; }
+  .hook { border:1px solid var(--border); border-radius:var(--radius); padding:1rem 1.2rem; background:var(--bg-panel); box-shadow:var(--shadow-sm); }
+  .hook h4 { margin:0 0 .35rem; text-transform:none; letter-spacing:0; font-size:1.05rem; color:var(--cl-black); }
+  .hook h4 .hn { display:inline-block; min-width:1.7em; color:var(--cl-crimson); font-weight:800; }
+  .hook p { margin:.4rem 0; }
+  .hook .tpl { font-family:var(--font-display); font-weight:500; font-size:.95rem; color:var(--cl-black); background:var(--cl-crimson-soft); border-radius:8px; padding:.55rem .8rem; margin:.5rem 0; }
+  .hook .eg { color:var(--text-muted); font-size:.96rem; }
+  .hook .eg b { color:#178048; }
+  .mini-label { font-family:var(--font-display); font-size:.72rem; font-weight:800; text-transform:uppercase; letter-spacing:.08em; color:var(--cl-mid); }
+</style>
+
+</head>
+<body>
+<div class="cl-wrap">
+
+  <!-- ============ HERO ============ -->
+  <header class="cl-hero">
+    <img class="cl-brand-logo" src="https://assets.cdn.filesafe.space/ybe7GTcbvnTIWFX0Hos9/media/66f909a24c8d5f82216f1acd.png" alt="Coach Launch">
+    <h1 class="formula-title">The <span class="hl">$100K</span> Day Engine™</h1>
+    <div class="guide-name">Pixie Dust <span class="hl">Chat™</span></div>
+    <p class="cl-eyebrow">Client Flywheel™ · Step 8 · Pixie Dust Chat™</p>
+    <p class="subtitle">Turn one comment into a real conversation, and a real conversation into a seat at your event, a booked call or a sale. Built on a constraints tool that shows them their gap.</p>
+  </header>
+
+  <!-- ============ THE MAP (3 PILLARS / 9 STEPS) ============ -->
+  <section>
+    <p class="cl-eyebrow" style="text-align:center;">The $100K Day Engine™ · 3 Pillars · 9 Steps</p>
+    <p class="map-intro">Here's the whole system at a glance. <strong>Pixie Dust Chat™</strong> is Step 8, the second step of the Client Flywheel™, the third pillar.</p>
+    <div class="map">
+      <div class="map-grid">
+
+        <div class="pillar">
+          <div class="pillar-cat"><span class="cnum">1</span><span class="cword">Offer</span></div>
+          <div class="pillar-bar">Offer Matrix™</div>
+          <div class="step"><span class="snum">1</span><div class="sname">$Million Story™</div><span class="stag">Be the voice in their head</span></div>
+          <div class="step"><span class="snum">2</span><div class="sname">Magic Formula™</div><span class="stag">Make competition irrelevant</span></div>
+          <div class="step"><span class="snum">3</span><div class="sname">Red Diamond Offer™</div><span class="stag">Offers they can't say no to</span></div>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-cat"><span class="cnum">2</span><span class="cword">Money</span></div>
+          <div class="pillar-bar">Money Magnet™</div>
+          <div class="step"><span class="snum">4</span><div class="sname">The Sniper Close™</div><span class="stag">The audience closes themselves</span></div>
+          <div class="step"><span class="snum">5</span><div class="sname">Cash Flow Engine™</div><span class="stag">Profit before anyone shows up</span></div>
+          <div class="step"><span class="snum">6</span><div class="sname">Genie X Converter™</div><span class="stag">Close sales while you sleep</span></div>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-cat"><span class="cnum">3</span><span class="cword">Clients</span></div>
+          <div class="pillar-bar">Client Flywheel™</div>
+          <div class="step"><span class="snum">7</span><div class="sname">Goliath Content™</div><span class="stag">10X output, zero overwhelm</span></div>
+          <div class="step here"><span class="snum">8</span><span class="here-tag">You are here</span><div class="sname">Pixie Dust Chat™</div><span class="stag">Premium buyers for $5 a day</span></div>
+          <div class="step"><span class="snum">9</span><div class="sname">Dragon Fire Ads™</div><span class="stag">Fill every event on demand</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT IT IS ============ -->
+  <section>
+    <h2>What Is Pixie Dust Chat™?</h2>
+    <p class="cl-lead">Pixie Dust Chat™ is your DM funnel. Someone comments one word on a short video, and a real conversation takes them to your event, a call or a sale.</p>
+
+    <p>Most funnels send everyone to a landing page and hope. This one starts a conversation instead.</p>
+    <p>The comment shows they want it. One easy question sorts them. Your <strong>Pixie Value Bomb™</strong>, a short constraints tool, shows them their gap in their own numbers. One small win shows them the bigger problem. And then the next step makes sense on its own.</p>
+
+    <div class="formula-box">Comment ad <span class="v">→</span> Message 1 <span class="v">(A/B/C/D)</span> <span class="v">→</span> your Pixie Value Bomb™ <span class="v">→</span> the small win <span class="v">→</span> your event, a call or a yes in the DM</div>
+
+    <div class="cl-quote">
+      <div class="q-title">The whole idea</div>
+      <p>You don't convince anyone to buy. You help them see their situation so clearly that the next step makes sense.</p>
+    </div>
+
+    <div class="cl-stat">
+      <div class="num">$5</div>
+      <div class="label">a day behind each of <strong>three comment videos</strong> is enough to start. You post them yourself first, run the first 10–20 conversations by hand, then turn the posts into ads.</div>
+    </div>
+
+    <h3>What Pixie Dust Chat™ is NOT</h3>
+    <p>It's not a chatbot that sells for you. A person sends the most important message, and the first 10–20 conversations are all by hand.</p>
+    <p>It's not a pitch in the DMs. No link, no price and no booking link until they've had a small win.</p>
+    <p>And it's never a freebie. Tips, ebooks and checklists give something away. A Pixie Value Bomb™ shows them their own problem and sends their result back to you. That's what starts the conversation.</p>
+  </section>
+
+  <!-- ============ WHERE IT FITS ============ -->
+  <section>
+    <h2>Where It Fits</h2>
+    <p>Pixie Dust Chat™ is <strong>Step 8</strong> — the second step of the <strong>Client Flywheel™</strong>, the pillar that fills your room.</p>
+
+    <p class="subhead">What feeds in</p>
+    <ul class="cl-checklist">
+      <li><strong>$Million Promise™</strong> and <strong>The Golden Avatar™</strong> → who you're talking to, and the words they use.</li>
+      <li><strong>SCORE™ Card</strong> → your three problems (C-1) become buckets A, B and C. Your proof and your offer come from here too.</li>
+      <li><strong>Magic Formula™</strong> → your value bomb uncovers the gaps in one of its steps, or across the whole system.</li>
+      <li><strong>Money Model</strong> → the offers behind your three paths. Your value bomb is built backward from them.</li>
+      <li><strong>Goliath Content™ Map</strong> (if you've built it) → its Slingshot Hooks™ open your ads.</li>
+    </ul>
+
+    <div class="cl-callout warning">
+      <div class="cl-callout-title">⚠ No constraints tool, no conversation</div>
+      <p>Pixie Dust Chat™ only works with a constraints tool. Your Pixie Value Bomb™ is what you promise in the ad and what you send in the DM.</p>
+      <p>Without it, the conversation has nothing to diagnose, and it turns into a pitch. Build it first.</p>
+    </div>
+  </section>
+
+  <!-- ============ THE PROBLEMS ============ -->
+  <section>
+    <h2>The Three Problems This Solves</h2>
+
+    <p class="subhead">1. Likes from the wrong people</p>
+    <p>You post every day, and the likes come from other coaches. Nobody who'd actually buy says a word.</p>
+    <p>A comment ad asks for one thing — a word in the comments — so the people who raise their hand are the people who want what you have.</p>
+
+    <p class="subhead">2. DMs that go nowhere</p>
+    <p>Someone shows interest, and you send five paragraphs, a link and a price. Then nothing.</p>
+    <p>That's not a conversation. It's a brochure. Pixie Dust Chat™ gives you every message word for word, one question at a time.</p>
+
+    <p class="subhead">3. Pushing everyone to a call</p>
+    <p>Not everyone is ready for a call. Push them anyway and you lose the early ones and annoy the ready ones.</p>
+    <p>The path question lets each person pick the next step that fits: your event, a call, or a yes right there in the chat.</p>
+  </section>
+
+  <!-- ============ VALUE BOMB ============ -->
+  <section>
+    <h2>C · Connect — Your Pixie Value Bomb™</h2>
+    <p class="cl-lead">A Pixie Value Bomb™ is a short calculator, scorecard, quiz or audit, with 4 to 6 inputs, that uncovers the gap holding your ideal client back.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>An ordinary freebie</th><th>A Pixie Value Bomb™</th></tr></thead>
+        <tbody>
+          <tr><td>10 tips for better sales</td><td>Find the stage where you're losing buyers</td></tr>
+          <tr><td>Social media checklist</td><td>Audit your last three posts</td></tr>
+          <tr><td>Free marketing ebook</td><td>Calculate your lead-to-call conversion</td></tr>
+          <tr><td>General business training</td><td>Find the one bottleneck limiting your growth</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>The test:</strong> what will they know after using it that they didn't know before? If the answer is "nothing specific", it won't start a conversation.</p>
+
+    <p class="subhead">The three rules — it passes all three, or it isn't one</p>
+    <ul class="cl-checklist">
+      <li><strong>Built backward from your offer.</strong> It solves a small piece of the same problem your paid offer solves.</li>
+      <li><strong>Diagnostic.</strong> It shows them their own constraint, from their own numbers or answers.</li>
+      <li><strong>It sends something back.</strong> They tap Copy my result and paste it into the DM.</li>
+    </ul>
+
+    <p class="subhead">The three jobs it does at once</p>
+    <ul class="cl-checklist">
+      <li><strong>Shows them the constraint</strong>, before you've said a word about your offer.</li>
+      <li><strong>Picks the path.</strong> Their result tells you: your event, a call, or a close in the DM.</li>
+      <li><strong>Collects market research.</strong> Every result tells you exactly what your market is stuck on.</li>
+    </ul>
+
+    <p class="subhead">Two ways to build it — both uncover gaps</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th></th><th>A · One step</th><th>B · Your whole Magic Formula™</th></tr></thead>
+        <tbody>
+          <tr><td><strong>What it does</strong></td><td>Turns one step of your Magic Formula™ into a tool that uncovers the gaps inside that step</td><td>One tool across your whole system that shows which phase is their gap</td></tr>
+          <tr><td><strong>Best when</strong></td><td>One step is where your people get stuck most</td><td>Your people don't know where the problem is</td></tr>
+          <tr><td><strong>Its three constraints</strong></td><td>The three things that make that step work</td><td>Your three phases</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="story-eg">
+      <p class="mini-label">The model — our Launch Constraint Calculator</p>
+      <p>Coaches enter their last virtual event: goal, price, registered, showed up, bought. A few questions later it names their constraint (getting people in, getting them to buy, or keeping them on the path), shows what each fix is worth, and they tap Copy my result into the DM.</p>
+      <p class="land">No event yet → our event. A big gap → a call. One specific leak → a close in the DM.</p>
+    </div>
+  </section>
+
+  <!-- ============ FOUR THINGS ============ -->
+  <section>
+    <h2>The C·H·A·T Method</h2>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th></th><th>Stage</th><th>What happens</th></tr></thead>
+        <tbody>
+          <tr><td><strong>C</strong></td><td>Connect · the constraint</td><td>Lead with your Pixie Value Bomb™, never a pitch</td></tr>
+          <tr><td><strong>H</strong></td><td>Heat · build the gap</td><td>Use their result to build the gap: where they are, what it costs, where you fit</td></tr>
+          <tr><td><strong>A</strong></td><td>Ask · the invitation</td><td>Invite, don't push, and only when they want to know more</td></tr>
+          <tr><td><strong>T</strong></td><td>Take · the roads</td><td>The event is the main road. The call is the side door.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="subhead">Every message builds one of four things</p>
+    <p>Each message has one job. In order:</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Stage</th><th>The question in their head</th><th>Built by</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Clarity</strong></td><td>Do I understand why you're messaging me?</td><td>Message 1</td></tr>
+          <tr><td><strong>Certainty</strong></td><td>Do I know what's blocking me, and can it be fixed?</td><td>Your Pixie Value Bomb™, then the small win</td></tr>
+          <tr><td><strong>Trust</strong></td><td>Are you genuinely trying to help?</td><td>The small win and the path question</td></tr>
+          <tr><td><strong>Action</strong></td><td>The next step makes sense, so I take it.</td><td>The close</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="subhead">The rules of the DM</p>
+    <ul class="cl-checklist">
+      <li><strong>One question per message, then wait.</strong> Never five paragraphs and a link.</li>
+      <li><strong>A reason for every question.</strong> "Because…" makes it worth answering.</li>
+      <li><strong>Say back what their answer means.</strong> They see their answer changed the conversation.</li>
+      <li><strong>Short and casual.</strong> Two to six lines. You're a person, not a brochure.</li>
+      <li><strong>No pitch before the small win.</strong> The invitation comes out of the diagnosis.</li>
+      <li><strong>Be honest</strong> that a call may include an offer.</li>
+      <li><strong>Never "just checking in."</strong> Every follow-up gives a new reason to reply.</li>
+    </ul>
+  </section>
+
+  <!-- ============ THE FUNNEL ============ -->
+  <section>
+    <h2>The Funnel, Step by Step</h2>
+
+    <p class="subhead">1 · The comment ad</p>
+    <p>A 30–90 second video, talking to camera. It opens with a Slingshot Hook™, names the problem, offers your Pixie Value Bomb™ by name, and ends with one line: <em>"Comment [KEYWORD] below and I'll send it to you."</em></p>
+    <p>No button. No link. And it never gives away the answer your value bomb gives — if the ad answers it, nobody needs to comment.</p>
+    <p>You make three, each with a different hook and a genuinely different video (setting, clothes or angle). You post each one on your page first, with the comment line in the caption's first two lines and a pinned comment, and the ad runs from that post.</p>
+
+    <p class="subhead">2 · The public reply</p>
+    <p>A short reply under their comment, rotated so they don't all look the same: <em>"Just sent it to your DMs. Check your Requests folder if you don't see it."</em></p>
+
+    <p class="subhead">3 · Message 1 — the four buckets</p>
+    <p>Never ask "How can I help?" Nobody knows how to answer it. Give them four easy choices instead.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Letter</th><th>Where it comes from</th><th>Where it goes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>A</strong></td><td>Your value bomb's first constraint, in their words</td><td>Gets your value bomb</td></tr>
+          <tr><td><strong>B</strong></td><td>The second constraint</td><td>Gets your value bomb</td></tr>
+          <tr><td><strong>C</strong></td><td>The third constraint</td><td>Gets your value bomb</td></tr>
+          <tr><td><strong>D</strong></td><td>"I'm not there yet"</td><td>Straight to your event — no tool</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="story-eg">
+      <p class="mini-label">Message 1 — the shape</p>
+      <p>Hey [Name]! I'm messaging because you asked for [your tool's name]. Quick one so I send you the right version. Which sounds most like you right now?</p>
+      <p>A) … B) … C) … D) …</p>
+      <p class="land">Just reply A, B, C or D, because the first thing I'd look at is different for each.</p>
+    </div>
+    <div class="cl-callout tip">
+      <div class="cl-callout-title">▲ Why Message 1 is never the link</div>
+      <p>After someone comments, Meta lets you send just <strong>one</strong> private reply, within 7 days, and nothing more until they answer. Spend it on the question. Once they reply, you have 24 hours from their last message to keep talking.</p>
+    </div>
+
+    <p class="subhead">4 · Message 2 — say it back, send the tool</p>
+    <p>Tell them what their letter means, hand them your value bomb, and ask them to tap <strong>Copy my result</strong> and paste it back. Their result turns "I want more clients" into real numbers you can help with.</p>
+    <p>D never gets the tool. A tool that can't help them yet is how you lose them. D gets your event.</p>
+
+    <p class="subhead">5 · Message 3 — the small win</p>
+    <p>When their result lands, a person replies within 2 hours. Name their result in their terms, then give one thing they can do this week, taken from your value bomb's quick wins. That's the Heat: the gap gets real.</p>
+    <p>A small fix that works makes the bigger problem easy to see. Then ask the path question:</p>
+    <div class="story-eg">
+      <p class="mini-label">The path question</p>
+      <p>What would help most from here?<br>A) Seeing how I [get the result], start to finish<br>B) A plan built on my [situation]<br>C) Just getting my [problem] fixed</p>
+      <p class="land">Because I'll point you to the right next step, not just a call.</p>
+    </div>
+
+    <p class="subhead">6 · The three ways to close</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th></th><th>Path 1 · Your event</th><th>Path 2 · Your call</th><th>Path 3 · Close in the DM</th></tr></thead>
+        <tbody>
+          <tr><td><strong>For people who are</strong></td><td>Early, or still learning</td><td>Facing a big gap that needs a plan</td><td>Clear on one specific problem</td></tr>
+          <tr><td><strong>Usually</strong></td><td>Answered D, or picked A</td><td>Picked B</td><td>Picked C</td></tr>
+          <tr><td><strong>The offer</strong></td><td>Your virtual event</td><td>Your call</td><td>An offer they can buy without a call</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Telling someone "I don't think a call is the right step yet" builds more trust than any pitch. And after your event, a "while you have me" message brings attendees back to the DMs for Path 2 or Path 3.</p>
+    <p>Path 3 is only for an offer someone can say yes to without a call. Making a ready buyer book a call is how you lose them.</p>
+
+    <p class="subhead">7 · One follow-up per stage</p>
+    <p>One follow-up, inside 24 hours of their last message, with a new reason to reply. Then stop.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Where they stopped</th><th>Send</th></tr></thead>
+        <tbody>
+          <tr><td>No reply to Message 1</td><td>"Still keen on [your tool]? Just reply A, B, C or D and I'll send the right one."</td></tr>
+          <tr><td>Got the tool, sent nothing back</td><td>"Did you get a chance to try it? Most people are surprised by what shows up first."</td></tr>
+          <tr><td>Got the small win, didn't pick a path</td><td>"Did you get a chance to try [the small win]? Curious what happened."</td></tr>
+          <tr><td>Said yes to a call, didn't book</td><td>"Here's the link again. Or send me two times that suit and I'll lock one in."</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ OBJECTIONS ============ -->
+  <section>
+    <h2>When They Push Back</h2>
+    <p>An objection tells you which doubt is left. Answer that, or respect the no. No canned rebuttals.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>They say</th><th>It usually means</th><th>You say</th></tr></thead>
+        <tbody>
+          <tr><td>"No time."</td><td>The benefit isn't clear</td><td>How long it takes, and what they leave with.</td></tr>
+          <tr><td>"Is this a sales call?"</td><td>They don't trust it yet</td><td>"I'll help either way. If working together looks like a fit, I'll mention it. If not, you keep the plan."</td></tr>
+          <tr><td>"Send me info."</td><td>They decide alone</td><td>Send it. "Happy to answer anything after you've had a look."</td></tr>
+          <tr><td>"I need to think."</td><td>One doubt is left</td><td>"Totally fair. Is there one thing I could clear up?"</td></tr>
+          <tr><td>"I'll just do it myself."</td><td>They want to try first</td><td>"Love that. Try it and tell me what happens."</td></tr>
+          <tr><td>"Not interested."</td><td>No intent right now</td><td>"All good. [Your tool] is yours to keep."</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ SWITCH IT ON ============ -->
+  <section>
+    <h2>Switch It On</h2>
+    <p>Do these in order. The first one is the one that makes the rest work.</p>
+
+    <p class="subhead">1 · Post your three videos first</p>
+    <p>Post each comment video as an Instagram Reel and on your Facebook Page. Your ads will run from these posts, so they come first.</p>
+    <p><strong>The caption's first two lines</strong> are all most people see before "See more", so the ask goes there. Line 1 is your hook line. Line 2 is the comment line: "💬 Comment [KEYWORD] and I'll send you my free [tool]." Keep the comment line at the end too.</p>
+    <p>Never put "you" next to a money figure ("Stuck at $20K?"). Meta's personal attributes policy rejects ads that imply they know someone's finances. Write "Why most coaches stall at $20K…" instead.</p>
+    <p><strong>Pin a comment</strong> from your page on every post, on Facebook and Instagram: "💬 Comment [KEYWORD] below and I'll send you my free [tool] 👇". It shows the exact word to type, and the post never has zero comments.</p>
+
+    <p class="subhead">2 · Run it by hand first</p>
+    <p>Answer every comment yourself, word for word from your Pixie DM Script. After 10–20 conversations, fix anything that felt awkward. Only then automate it and put money behind it.</p>
+
+    <p class="subhead">3 · Set up the comment auto-reply (HighLevel)</p>
+    <p>In HighLevel go to Automation → Workflows → Create Workflow, and start from scratch. Name it "[Tool] Comment [KEYWORD] (Instagram)".</p>
+    <ol><li>Trigger: <strong>Instagram Comment(s) On A Post</strong>. Select your three posts, set the keyword filter to <strong>contains [KEYWORD]</strong>, first-level comments only.</li><li>Action 1: reply publicly to the comment: "Just sent it to your DMs. Check your Requests folder if you don't see it." Write two or three versions so they don't all look the same.</li><li>Action 2: send the private reply with <strong>Message 1</strong> (the A/B/C/D question). Meta allows one private reply, within 7 days of the comment, so it's never the link.</li><li>Action 3: add a tag, so you can count where people came from.</li></ol>
+    <p>Copy the workflow for Facebook and change the trigger to <strong>Facebook Comment(s) On A Post</strong>. The Facebook trigger doesn't cover Instagram, so you need both.</p>
+    <p>Test it on the organic posts from a personal account, on both apps: the public reply appears and Message 1 arrives (on Instagram it lands in Requests). No HighLevel? Keep answering by hand. It works.</p>
+
+    <p class="subhead">4 · Your comment ads (Meta Ads Manager)</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Setting</th><th>Choose</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Campaign</td><td>+ Create → <strong>Engagement</strong>. Name it "[Business] </td><td> [Tool] </td><td> Comment </td><td> Cold"</td><td>Engagement holds the post engagement goal</td></tr>
+          <tr><td>Conversion location</td><td><strong>On your ad</strong></td><td>They watch and comment on the ad itself</td></tr>
+          <tr><td>Performance goal</td><td>Engagement type <strong>Post engagement</strong>, goal <strong>Maximise engagement with a post</strong></td><td>This ad's job is comments. ThruPlay finds people who watch, not people who comment, so don't use it here</td></tr>
+          <tr><td>Budget</td><td>Each video in its <strong>own ad set</strong>, with the same daily budget, from $5 a day (Coach Launch runs $15 a day per video)</td><td>A fair test. In one shared ad set Meta picks a favourite and barely shows the others</td></tr>
+          <tr><td>Audience</td><td>Your countries, broad, no interests. Exclude your Video Viewers 25% audience once it exists</td><td>The hook does the targeting, and warm viewers get the Send Message ads instead</td></tr>
+          <tr><td>Placements</td><td>Advantage+ on, with Facebook and Instagram Feeds and Reels in</td><td>Meta finds the cheapest views</td></tr>
+          <tr><td>Ad creative</td><td><strong>Use existing post</strong> and pick the organic post. One ad per video</td><td>Keeps the comment auto-reply working, and all the comments stay on one post as social proof</td></tr>
+          <tr><td>Creative enhancements</td><td>Off (added music, text, auto-crop)</td><td>They can change how your video looks and sounds</td></tr>
+          <tr><td>Tracking</td><td>Your own Meta pixel</td><td>It tracks visits to your Pixie Value Bomb™ from the ad</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Publish, then test on the live ad: comment your keyword from a personal account. If the DM doesn't fire, open the HighLevel trigger, set the post type to <strong>Custom</strong>, paste the ad's post URL and test again.</p>
+    <p>Once winners are clear, move them into one ad set with a bigger budget, and send any new video through its own ad set first. If you edit a caption on a post that's running as an ad, the ad can go back into review for a few hours: wait until it shows Active before you change the budget.</p>
+
+    <p class="subhead">5 · Build your warm audience (Meta Ads Manager)</p>
+    <p>Audiences → Create audience → Custom audience → Video. Choose people who watched <strong>25% or more</strong> of your comment videos, and name it "Video Viewers 25%". Your comment ads fill it while they run.</p>
+
+    <p class="subhead">6 · Your Send Message ads (Once the warm audience has people in it)</p>
+    <p>These take people who already watched you straight into a DM. If you use HighLevel, build them in HighLevel's Ad Manager (Marketing → Ad Manager) so the DMs land in your Conversations. Otherwise use Meta Ads Manager.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Setting</th><th>Choose</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Objective</td><td><strong>Engagement</strong>. Special Ad Category: not applicable</td><td>Meta's DM ads sit under Engagement</td></tr>
+          <tr><td>Conversion location and goal</td><td><strong>Messaging apps</strong>, goal <strong>Maximise number of conversations</strong></td><td>Meta finds people likely to start a chat</td></tr>
+          <tr><td>Messaging apps</td><td>Facebook Messenger and Instagram Direct on, WhatsApp off</td><td>People reply where they're most active</td></tr>
+          <tr><td>Budget</td><td>$5 a day until the audience is over about 1,000 people</td><td>A bigger budget on a small audience shows the same people the ad too often</td></tr>
+          <tr><td>Audience</td><td>Video Viewers 25%</td><td>They already know you, so a DM is a small step</td></tr>
+          <tr><td>Ads</td><td>Your two Send Message videos, as two ads in one ad set while the audience is under about 5,000</td><td>They don't bid against each other for the same people</td></tr>
+          <tr><td>Button</td><td><strong>Send Message</strong></td><td>It opens the chat in one tap</td></tr>
+          <tr><td>Conversation Form</td><td>Greeting: Message 1 without the A–D lines. Four quick replies: short forms of A, B, C and D. Each quick reply's automated response: its Message 2 (D gets your event invite)</td><td>One tap is easier than typing, and they get your value bomb after one reply</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Check the Messenger and Instagram previews, then publish. Test from a personal account: tap the ad, tap a letter, and check your value bomb link arrives.</p>
+
+    <p class="subhead">7 · Track every conversation</p>
+    <p>One sheet, one row per conversation: date, ad, letter, tool sent, result sent back, their words, path, outcome and follow-up. Every result someone sends back is market research.</p>
+
+    <p class="subhead">8 · Read the numbers</p>
+    <p>Leave a new ad alone for 3 days while Meta learns. Judge each video once it has had about $30–45 spend <em>and</em> 3 days. Keep the ones with the lowest cost per comment (comment ads) or cost per conversation (Send Message ads) and a 40%+ reply rate to Message 1. Pause anything costing twice your best ad. Change one thing at a time.</p>
+    <p>In the end, judge everything on <strong>cost per booked call or sale</strong>. A cheap comment from the wrong person is worth nothing.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Number</th><th>What it is</th><th>Aim for</th></tr></thead>
+        <tbody>
+          <tr><td>Hook rate</td><td>3-second views ÷ impressions</td><td>Above 40%</td></tr>
+          <tr><td>Hold rate</td><td>15-second views ÷ impressions</td><td>8–10%</td></tr>
+          <tr><td>Cost per 25% video view</td><td>Spend ÷ 25% views</td><td>Under $1</td></tr>
+          <tr><td>Reply rate to Message 1</td><td>Replies ÷ Message 1s sent</td><td>40%</td></tr>
+          <tr><td>DMs that book a call</td><td>Calls booked ÷ conversations</td><td>8–10%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>If this happens</th><th>Look at</th></tr></thead>
+        <tbody>
+          <tr><td>Views, but few comments</td><td>The hook and the comment line</td></tr>
+          <tr><td>DMs sent, few replies to Message 1</td><td>The first line and the buckets</td></tr>
+          <tr><td>They pick a letter, then vanish</td><td>Message 2</td></tr>
+          <tr><td>Tool used, few next steps</td><td>The small win and the path question</td></tr>
+          <tr><td>Calls booked, few sales</td><td>Who you're booking, and the offer</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Fix the earliest leak first.</p>
+
+    <p class="subhead">9 · Market back to it</p>
+    <p>Every week, look at your results sheet. Which constraint comes up most? Which number is everyone stuck on? What words do they use? Then aim next week's content, hooks and offers at exactly that.</p>
+
+  </section>
+
+  <!-- ============ USING THE BUILDERS ============ -->
+  <section>
+    <h2>Your Three Pixie Dust Chat™ Builders</h2>
+    <p>Run them in order. Each one reads the file the last one made.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Part</th><th>Builder</th><th>You leave with</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1</strong></td><td>Pixie Value Bomb™ Builder</td><td>Your Value Bomb Spec, and the working tool as a page you can share: <code>value-bomb-spec.md</code> + <code>value-bomb.html</code></td></tr>
+          <tr><td><strong>2</strong></td><td>Pixie DM Script Builder</td><td>Every message from the comment to the close: <code>pixie-dm-script.md</code></td></tr>
+          <tr><td><strong>3</strong></td><td>Pixie Call-Out Builder</td><td>Your keyword, three comment ads, two Send Message ads and three Open Door posts: <code>pixie-call-outs.md</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>You'll need your $Million Promise™, Golden Avatar™, Magic Formula™, SCORE™ Card and Money Model, plus your Goliath Content™ Map if you've built it.</p>
+    <p>Save everything in your $100K Day AI Workspace at <code>Client Engine/Client Flywheel/pixie-dust-chat/</code>. Then switch it on with the steps above.</p>
+  </section>
+
+  <!-- ============ MISTAKES ============ -->
+  <section>
+    <h2>Common Mistakes &amp; Fixes</h2>
+    <div class="mistake">
+      <h4>Giving away a freebie</h4>
+      <p>A tips list or an ebook gives them nothing to send back, so the conversation dies after "thanks".</p>
+      <p class="fix"><b>Fix:</b> Build a Pixie Value Bomb™ that shows them their own gap and sends their result back.</p>
+    </div>
+    <div class="mistake">
+      <h4>Sending the link in the first message</h4>
+      <p>You get one private reply after a comment. Spend it on the link and you can't ask anything else.</p>
+      <p class="fix"><b>Fix:</b> Message 1 is always the A/B/C/D question.</p>
+    </div>
+    <div class="mistake">
+      <h4>Pitching before the small win</h4>
+      <p>A price before they've seen their problem clearly reads like every other DM in their inbox.</p>
+      <p class="fix"><b>Fix:</b> No link, price or booking link until Message 3 has landed.</p>
+    </div>
+    <div class="mistake">
+      <h4>Automating before it works</h4>
+      <p>An automation runs your mistakes at scale.</p>
+      <p class="fix"><b>Fix:</b> Run 10–20 conversations by hand, fix what's awkward, then automate.</p>
+    </div>
+    <div class="mistake">
+      <h4>Giving the answer in the ad</h4>
+      <p>If the video tells them what your value bomb tells them, there's nothing left to comment for.</p>
+      <p class="fix"><b>Fix:</b> Name the problem and offer the tool. Leave the answer to the tool.</p>
+    </div>
+    <div class="mistake">
+      <h4>ThruPlay on a comment ad</h4>
+      <p>ThruPlay finds people who watch, not people who comment.</p>
+      <p class="fix"><b>Fix:</b> Engagement → Post engagement → Maximise engagement with a post.</p>
+    </div>
+    <div class="mistake">
+      <h4>A new ad-only post</h4>
+      <p>Comment auto-replies are unreliable on posts that only exist as ads.</p>
+      <p class="fix"><b>Fix:</b> Post the video on your page first, then choose Use existing post for the ad.</p>
+    </div>
+    <div class="mistake">
+      <h4>Judging ads on cheap comments</h4>
+      <p>The cheapest comments often come from people who'll never buy.</p>
+      <p class="fix"><b>Fix:</b> Judge every ad on cost per booked call or sale.</p>
+    </div>
+  </section>
+
+  <!-- ============ IS IT READY ============ -->
+  <section>
+    <h2>Is It Ready?</h2>
+    <ul class="cl-checklist">
+      <li><strong>Value bomb:</strong> passes all three rules, has 4–6 inputs, and Copy my result works on a phone.</li>
+      <li><strong>Buckets:</strong> A, B and C are your value bomb's three constraints, in your avatar's words. D is "not there yet."</li>
+      <li><strong>Message 1:</strong> one question, a reason, no link, no pitch.</li>
+      <li><strong>Ads:</strong> three different hooks, none gives the answer away, each caption opens with the hook and the comment line, no button, and each runs from its own post in its own ad set.</li>
+      <li><strong>Message 2:</strong> says the letter back, sends the tool, asks for their copied result. D never gets the tool.</li>
+      <li><strong>Message 3:</strong> one small win per bucket, then the path question.</li>
+      <li><strong>Paths:</strong> every link is real, or flagged to add.</li>
+      <li><strong>Follow-ups:</strong> one per stage, each with a new reason.</li>
+      <li><strong>Honest:</strong> no invented results, deadlines or testimonials.</li>
+      <li><strong>Saved:</strong> your Spec, your tool, your DM Script and your call-outs, one canonical copy each.</li>
+    </ul>
+    <p>Every box ticked? Post your first video and answer the first ten comments yourself.</p>
+  </section>
+
+  <!-- ============ NEXT STEP ============ -->
+  <section>
+    <div class="cl-cta">
+      <h2 class="cta-title">Ready to Build Your $100K Day Masterclass</h2>
+      <h3 class="cta-subtitle">The ultimate one-to-many client acquisition system</h3>
+      <p class="cta-sub">Use the Pixie Dust Chat™ builders in Coach Launch Academy™ to build yours with AI-guided tools and premium one-on-one consulting &amp; coaching.</p>
+      <a class="cta-btn" href="https://portal.coachlaunch.com" target="_blank" rel="noopener">Join the $100K Day Accelerator™</a>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <section>
+    <div class="cl-quote">
+      <div class="q-title">Remember</div>
+      <p>A comment is a hand going up. Your job isn't to sell to it — it's to have a useful conversation with it. One question at a time, one small win, and the next step makes sense on its own. Answer your first ten by hand this week, and write down every word they say back to you.</p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="cl-foot">
+    <p>Coach Launch · The $100K Day Engine™ — Client Flywheel™ · Step 8 · Pixie Dust Chat™ · Your DM funnel</p>
+    <p>For Coach Launch clients. Built in Matthew White's voice.</p>
+  </footer>
+
+</div>
+</body>
+</html>
+<!-- end of guide -->

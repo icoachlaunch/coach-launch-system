@@ -40,6 +40,36 @@ $skills = @{
   fill an event. It writes the spec and the positioning, never the finished artwork.
 '@
   }
+  'copy-chief' = @{
+    name = 'cl-copy-chief'
+    description = @'
+  The Copy Chief™ — Coach Launch's editing pass for any finished piece of copy, for Coach Launch or a
+  client (email, social post, ad, video script, page or page section, sales letter, Enrollment Doc,
+  event pitch, Event Magnet™ copy, lesson). Runs 16 checks in three passes in a fixed order, the Shape
+  (the five SCORE™ acts, flagged and never rebuilt), the Flow, then the Words. Reports what fails with
+  severity and the one thing to fix first, then fixes all, picked checks or a full polish. Hands back
+  the clean piece in the business's own Brand Voice with a before/after table, a score out of 10 and a
+  Ship it or Hold it call. Never writes from scratch and never invents a fact; missing proof becomes a
+  PROOF NEEDED flag. Use whenever someone wants copy edited, critiqued, reviewed, scored, tightened or
+  made ready to ship, such as 'run the copy chief on this', 'is this email ready', 'edit my ad' or
+  'what's wrong with this post', even if they just paste copy and ask for thoughts.
+'@
+    preamble = @'
+# RUNNING AS A CLAUDE SKILL — read this first
+
+- If the person's message already holds the piece (pasted or attached), don't ask for it again. Give
+  the opening in three lines at most (who you are, the three passes, "your voice wins, your facts stay
+  yours"), then go straight to STEP 1 with what they sent.
+- If they invoke it with no piece, run the OPENING MESSAGE exactly as written.
+- Look for their documents (Section E) in the project, the uploaded files or the workspace before you
+  ask for anything. For Coach Launch's own copy, the Brand Voice and the Client Engine assets are in the
+  CLIENT ENGINE workspace (`Reference/brand-voice.md`, `Client Engine/Offer Matrix/…`).
+- Everything below is the tool. Follow it as written.
+
+---
+
+'@
+  }
   # 'authority-detonator' was removed 2026-11-09: the real skill (cl-authority-detonator V4) lives in
   # G:\Shared drives\CLIENT ENGINE\skills\ and is packaged from there, not from this repo's V1 prompt.
 }
@@ -56,7 +86,11 @@ if (-not $prompt) { throw "Prompt not found: $Module-prompt.md under modules/" }
 
 $body = ([IO.File]::ReadAllText($prompt.FullName, $enc) -replace "`r`n", "`n").Trim("`n")
 $front = "---`nname: $($meta.name)`ndescription: >`n$($meta.description.TrimEnd())`n---`n`n"
-$skillText = $front + $body + "`n"
+$pre = ''
+if ($meta.ContainsKey('preamble')) { $pre = ($meta.preamble -replace "`r`n", "`n") }
+$descLen = ($meta.description -replace '\s+', ' ').Trim().Length
+if ($descLen -gt 1024) { throw "Description is $descLen characters; claude.ai allows 1024." }
+$skillText = $front + $pre + $body + "`n"
 
 # ---- write the zip -----------------------------------------------------------
 $dist = Join-Path $root 'dist'
