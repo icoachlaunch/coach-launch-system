@@ -335,25 +335,75 @@
 
   <!-- ============ SWITCH IT ON ============ -->
   <section>
-    <h2>Switch It On</h2>
-    <p>Do these in order. The first one is the one that makes the rest work.</p>
+    <h2>Set It Up and Switch It On</h2>
+    <p>Do these in order. Step 1 is the full setup we build for our done-for-you clients: it's what gets you early wins, so don't skip it.</p>
 
-    <p class="subhead">1 · Post your three videos first</p>
+    <p class="subhead">1 · Get set up before you build anything (The full setup)</p>
+    <p>This is the same setup we build for our done-for-you clients. It's what turns the first conversations into early wins, because nobody falls through the cracks. Read how the pieces connect first, then tick every line before you spend a cent.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>When this happens</th><th>This runs</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td>Someone comments your keyword</td><td>The comment auto-reply (step 6)</td><td>Replies under the comment and sends Message 1, the A/B/C/D question</td></tr>
+          <tr><td>They reply with a letter</td><td>Workflow 1 (step 3)</td><td>Sends Message 2 with your value bomb link, or your event invite for D</td></tr>
+          <tr><td>They finish your value bomb</td><td>Workflow 2 (step 3)</td><td>Saves their email and result on their contact, starts the emails and tells you to send Message 3</td></tr>
+          <tr><td>You send Message 3 within 2 hours</td><td>You, by hand</td><td>The small win and the path question: event, call or a yes in the DM</td></tr>
+          <tr><td>They book a call</td><td>Workflow 3 (step 3)</td><td>Stops the follow-up and starts the booked emails</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>No HighLevel?</strong> Every one of these can be done by hand: you reply to comments, send the link and log results in your sheet. Start that way, and add the automations as the conversations grow.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Set up</th><th>How</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Your Pixie Value Bomb™ is live</td><td>It loads on your own domain with the padlock, your booking link is set, and <strong>your own Meta pixel</strong> fires (check with Meta Pixel Helper)</td><td>The ads track visits, and nobody hits a broken page</td></tr>
+          <tr><td>It captures the email</td><td>A required email box just above the result button: "Where should we send your full breakdown?" The result still shows on screen straight away</td><td>Without it no emails are captured, so build this first</td></tr>
+          <tr><td>It sends the result to HighLevel</td><td>When they tap the result button, the tool sends their email, contact ID, constraint and answers to a HighLevel <strong>Inbound Webhook</strong> (Workflow 2 below)</td><td>Their result lands on their contact and starts the follow-up</td></tr>
+          <tr><td>Every DM link carries the contact ID</td><td>Send <code>yourdomain.com/tool?cid={{contact.id}}</code> in every DM</td><td>The email and the result land on the same contact as the DM</td></tr>
+          <tr><td>HighLevel Ad Manager is connected</td><td>Marketing → Ad Manager. Connect your Meta ad account and Facebook Page through the LeadConnector app</td><td>Your Send Message ads are built here</td></tr>
+          <tr><td>Instagram is connected to your Page</td><td>In Meta Business settings</td><td>Without it, Instagram Direct isn't available for your DMs</td></tr>
+          <tr><td>Your tags exist</td><td><code>[prefix]_src_comment</code>, <code>_src_dm</code>, <code>_link_sent</code>, <code>_completed</code>, one <code>_fix_</code> tag per constraint, <code>_booked</code></td><td>You can see where every buyer came from and where people stop</td></tr>
+          <tr><td>Your custom fields exist</td><td>One for each number your tool returns, for example goal, gap, readiness and top-fix value</td><td>Every result becomes market research you can sort</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Add the email box and the webhook to your value bomb.</strong> Go back to the chat where you built it and paste this, with your webhook URL from Workflow 2 (step 3):</p>
+    <pre class="prompt-box" style="white-space:pre-wrap;word-break:break-word;background:#f4f4f4;border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.5"><code>Add a required email box just above the result button, labelled "Where should we send your full breakdown?". When the button is tapped, still show the result straight away, and also send a POST request with JSON to [MY WEBHOOK URL] containing: email, cid (read from the page address, e.g. ?cid=123), the constraint they got, and every answer and number. Keep everything else the same and give me the whole file back.</code></pre>
+    <p><strong>Create your tags:</strong> in HighLevel go to Settings → Tags → Add Tag, and add each one. Pick a short prefix for this value bomb (we use <code>lcc_</code>).</p>
+    <p><strong>Create your custom fields:</strong> Settings → Custom Fields → Add Field → Contact. Use a number field for numbers and single line for words.</p>
+
+    <p class="subhead">2 · Post your three videos first</p>
     <p>Post each comment video as an Instagram Reel and on your Facebook Page. Your ads will run from these posts, so they come first.</p>
     <p><strong>The caption's first two lines</strong> are all most people see before "See more", so the ask goes there. Line 1 is your hook line. Line 2 is the comment line: "💬 Comment [KEYWORD] and I'll send you my free [tool]." Keep the comment line at the end too.</p>
     <p>Never put "you" next to a money figure ("Stuck at $20K?"). Meta's personal attributes policy rejects ads that imply they know someone's finances. Write "Why most coaches stall at $20K…" instead.</p>
     <p><strong>Pin a comment</strong> from your page on every post, on Facebook and Instagram: "💬 Comment [KEYWORD] below and I'll send you my free [tool] 👇". It shows the exact word to type, and the post never has zero comments.</p>
 
-    <p class="subhead">2 · Run it by hand first</p>
-    <p>Answer every comment yourself, word for word from your Pixie DM Script. After 10–20 conversations, fix anything that felt awkward. Only then automate it and put money behind it.</p>
+    <p class="subhead">3 · Build your three HighLevel workflows (HighLevel)</p>
+    <p>To build any workflow: Automation → Workflows → Create Workflow → Start from scratch. Click <em>Add New Trigger</em>, then the <em>+</em> under it to add each action. Name it, Save, and only switch it to <strong>Publish</strong> after you've tested it.</p>
+    <p><strong>Workflow 1 · their answer → your value bomb.</strong></p>
+    <ol><li>Trigger: <strong>Customer Replied</strong>, filtered to the Instagram and Facebook channels.</li><li>Add an <em>If/Else</em> branch on their reply (A, B, C or D). Answer A, B or C: send the matching Message 2 with your value bomb link (with <code>?cid={{contact.id}}</code>) and add <code>_link_sent</code>. Skip this if a Send Message ad's automated response already sent it.</li><li>Answer D: send the D version of Message 2, your event invite. No tool.</li><li>No result after 20 hours: send your one follow-up DM, inside Meta's 24-hour window from their last message.</li></ol>
+    <p><strong>Workflow 2 · their result → their contact.</strong></p>
+    <ol><li>Trigger: <strong>Inbound Webhook</strong>. Copy its URL into your value bomb (step 1), then finish the tool once yourself so HighLevel can see the fields it sends, and map them. Check your plan: this can be a paid trigger charged per run.</li><li>Find the contact by the contact ID. No ID (they found the tool without a DM)? Find or create them by email.</li><li>Update the contact: email and your custom fields.</li><li>Add <code>_completed</code> and the matching <code>_fix_</code> tag.</li><li>Start your email follow-up (finished, not booked).</li><li>Add an <em>Internal Notification</em> (email or SMS to you or your team), so a person sends Message 3 within 2 hours.</li></ol>
+    <p><strong>Workflow 3 · booked.</strong></p>
+    <ol><li>Trigger: <strong>Customer Booked Appointment</strong>, on your call calendar.</li><li>Add <code>_booked</code>, use <em>Remove From Workflow</em> to take them out of Workflow 1 and the not-booked emails, and start the booked emails.</li></ol>
+    <p>Test each one from a personal account before it goes live: answer A, get the link with your contact ID in it, finish the tool, and check your email and result land on the same contact.</p>
 
-    <p class="subhead">3 · Set up the comment auto-reply (HighLevel)</p>
+    <p class="subhead">4 · Write your email follow-up (HighLevel)</p>
+    <p>People who finish your value bomb but don't book get <strong>7 emails over 7 days</strong>: Day 0 their result, by constraint · the gap · the misdiagnosis (what they think the problem is versus what it is) · the cost of waiting · the order to fix things in · "I'll fix it myself" · last call. Every email ends on the same next step.</p>
+    <p>Build it as a workflow started by Workflow 2: a <em>Send Email</em> action, then <em>Wait</em> 1 day, then the next email, seven times. Write each email with your AI Workspace from your SCORE™ Card and your value bomb's three constraints. Keep each one short, with one idea and one link.</p>
+    <p>People who book get a short booked sequence instead: what to bring, a reminder the day before and an hour before. Booked contacts leave the not-booked emails at once (Workflow 3).</p>
+
+    <p class="subhead">5 · Run it by hand first</p>
+    <p>Answer every comment yourself, word for word from your Pixie DM Script. After 10–20 conversations, fix anything that felt awkward. Only then switch on the comment auto-reply and put money behind it.</p>
+
+    <p class="subhead">6 · Set up the comment auto-reply (HighLevel)</p>
     <p>In HighLevel go to Automation → Workflows → Create Workflow, and start from scratch. Name it "[Tool] Comment [KEYWORD] (Instagram)".</p>
     <ol><li>Trigger: <strong>Instagram Comment(s) On A Post</strong>. Select your three posts, set the keyword filter to <strong>contains [KEYWORD]</strong>, first-level comments only.</li><li>Action 1: reply publicly to the comment: "Just sent it to your DMs. Check your Requests folder if you don't see it." Write two or three versions so they don't all look the same.</li><li>Action 2: send the private reply with <strong>Message 1</strong> (the A/B/C/D question). Meta allows one private reply, within 7 days of the comment, so it's never the link.</li><li>Action 3: add a tag, so you can count where people came from.</li></ol>
     <p>Copy the workflow for Facebook and change the trigger to <strong>Facebook Comment(s) On A Post</strong>. The Facebook trigger doesn't cover Instagram, so you need both.</p>
     <p>Test it on the organic posts from a personal account, on both apps: the public reply appears and Message 1 arrives (on Instagram it lands in Requests). No HighLevel? Keep answering by hand. It works.</p>
 
-    <p class="subhead">4 · Your comment ads (Meta Ads Manager)</p>
+    <p class="subhead">7 · Your comment ads (Meta Ads Manager)</p>
     <div class="cl-table-wrap">
       <table class="cl-table">
         <thead><tr><th>Setting</th><th>Choose</th><th>Why</th></tr></thead>
@@ -373,10 +423,10 @@
     <p>Publish, then test on the live ad: comment your keyword from a personal account. If the DM doesn't fire, open the HighLevel trigger, set the post type to <strong>Custom</strong>, paste the ad's post URL and test again.</p>
     <p>Once winners are clear, move them into one ad set with a bigger budget, and send any new video through its own ad set first. If you edit a caption on a post that's running as an ad, the ad can go back into review for a few hours: wait until it shows Active before you change the budget.</p>
 
-    <p class="subhead">5 · Build your warm audience (Meta Ads Manager)</p>
+    <p class="subhead">8 · Build your warm audience (Meta Ads Manager)</p>
     <p>Audiences → Create audience → Custom audience → Video. Choose people who watched <strong>25% or more</strong> of your comment videos, and name it "Video Viewers 25%". Your comment ads fill it while they run.</p>
 
-    <p class="subhead">6 · Your Send Message ads (Once the warm audience has people in it)</p>
+    <p class="subhead">9 · Your Send Message ads (Once the warm audience has people in it)</p>
     <p>These take people who already watched you straight into a DM. If you use HighLevel, build them in HighLevel's Ad Manager (Marketing → Ad Manager) so the DMs land in your Conversations. Otherwise use Meta Ads Manager.</p>
     <div class="cl-table-wrap">
       <table class="cl-table">
@@ -395,10 +445,23 @@
     </div>
     <p>Check the Messenger and Instagram previews, then publish. Test from a personal account: tap the ad, tap a letter, and check your value bomb link arrives.</p>
 
-    <p class="subhead">7 · Track every conversation</p>
-    <p>One sheet, one row per conversation: date, ad, letter, tool sent, result sent back, their words, path, outcome and follow-up. Every result someone sends back is market research.</p>
+    <p class="subhead">10 · Your retargeting ads (Once your other ads have built audiences)</p>
+    <p>These stay in front of everyone who has already raised a hand, including people who started your value bomb but never finished it.</p>
+    <div class="cl-table-wrap">
+      <table class="cl-table">
+        <thead><tr><th>Setting</th><th>Choose</th></tr></thead>
+        <tbody>
+          <tr><td>Audience</td><td>People who engaged with your Page or Instagram, people who messaged your Page, and visitors to your value bomb page (from your pixel). Exclude anyone tagged <code>_booked</code></td></tr>
+          <tr><td>Ads</td><td>Up to seven short ads, one for each reason people don't buy that your SCORE™ Card answers</td></tr>
+          <tr><td>When</td><td>Only after your comment and Send Message ads have run long enough to fill these audiences</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-    <p class="subhead">8 · Read the numbers</p>
+    <p class="subhead">11 · Track every conversation</p>
+    <p>Your tags count most of it for you. Keep one sheet as well, one row per conversation: date, ad, letter, tool sent, result sent back, their words, path, outcome and follow-up. Every result someone sends back is market research.</p>
+
+    <p class="subhead">12 · Read the numbers</p>
     <p>Leave a new ad alone for 3 days while Meta learns. Judge each video once it has had about $30–45 spend <em>and</em> 3 days. Keep the ones with the lowest cost per comment (comment ads) or cost per conversation (Send Message ads) and a 40%+ reply rate to Message 1. Pause anything costing twice your best ad. Change one thing at a time.</p>
     <p>In the end, judge everything on <strong>cost per booked call or sale</strong>. A cheap comment from the wrong person is worth nothing.</p>
     <div class="cl-table-wrap">
@@ -427,7 +490,7 @@
     </div>
     <p>Fix the earliest leak first.</p>
 
-    <p class="subhead">9 · Market back to it</p>
+    <p class="subhead">13 · Market back to it</p>
     <p>Every week, look at your results sheet. Which constraint comes up most? Which number is everyone stuck on? What words do they use? Then aim next week's content, hooks and offers at exactly that.</p>
 
   </section>
