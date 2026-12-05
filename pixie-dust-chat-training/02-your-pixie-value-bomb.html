@@ -89,7 +89,7 @@
       <p class="sec-num">05</p>
       <h2>See one working: the <span class="hl">Example Calculator</span></h2>
       <p>This is a finished Pixie Value Bomb™, the Launch Constraint Calculator, working right here on the page. Coaches enter their last virtual event (a masterclass, workshop or challenge) and answer a few questions about it. It names where the event is leaking, shows what each fix would have been worth in dollars, and ends with two buttons: <strong>Book my Launch Diagnosis</strong> and <strong>Copy my diagnosis</strong>.</p>
-      <div class="watch"><small>Try it now</small><p>Press <strong>Fill in an example</strong>, then <strong>Show my diagnosis</strong>. The example numbers are made up, so you can see the whole result without your own. The booking button isn't connected in this copy.</p></div>
+      <div class="watch"><small>Try it now</small><p>Put in your own numbers (rough guesses are fine), answer the questions, then press <strong>Show my diagnosis</strong>. The booking button isn't connected in this copy.</p></div>
       <div class="lcc-frame"><div class="tool-bar"><i></i><i></i><i></i><span>Example Calculator · Launch Constraint Calculator</span></div>
 <!-- Coach Launch: Launch Constraint Calculator (paste into a GHL Custom Code element) -->
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -390,7 +390,6 @@
 
     <div class="actions">
       <button type="button" class="btn" id="lcc-go">Show my diagnosis</button>
-      <button type="button" class="linkbtn" id="lcc-example">Fill in an example</button>
       <p class="err" id="lcc-err" role="alert"></p>
     </div>
   </form>
@@ -829,15 +828,6 @@
     try { navigator.clipboard.writeText(lastText).then(done, fail); } catch (e) { fail(); }
   });
 
-  $('example').addEventListener('click', function () {
-    setMode('checkout');
-    var ex = { goal: 100000, revenue: 22000, price: 2000, regs: 400, attended: 120, buyers: 10, days: 14, adSpend: 3000, vipRev: 2800 };
-    Object.keys(ex).forEach(function (k) { $(k).value = ex[k]; });
-    var pick = { list: 'small', fit: 'mixed', stay: 'half', objection: 'think', offer: 'awkward', remind: 'email', replay: 'open', followup: 'few', tech: 'minor', track: 'sheet' };
-    Object.keys(pick).forEach(function (q) { var el = form.querySelector('input[name="' + q + '"][value="' + pick[q] + '"]'); if (el) el.checked = true; });
-    Array.prototype.forEach.call(form.querySelectorAll('input[name="channels"]'), function (e) { e.checked = e.value === 'social' || e.value === 'ads'; });
-    $('err').textContent = 'Example filled in. Press "Show my diagnosis".';
-  });
 })();
 </script>
 </div>
@@ -867,7 +857,7 @@
     <section class="sec" id="what-comes-back-into-the-dm" data-toc="08 · What comes back into the DM">
       <p class="sec-num">08</p>
       <h2>What comes back into <span class="hl">the DM</span></h2>
-      <p>This is what lands in the DM when someone taps Copy my diagnosis (from the built-in example):</p>
+      <p>This is what lands in the DM when someone taps Copy my diagnosis (an example result):</p>
       <pre class="dmcopy">My Launch Constraint diagnosis
 Your event is leaking in two places: Skill and System.
 Launch readiness: 5 of 14 checks passed. Gap to goal: $78,000.

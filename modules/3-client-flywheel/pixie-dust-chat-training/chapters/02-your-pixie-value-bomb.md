@@ -46,7 +46,7 @@ Without it, the conversation has nothing to diagnose, and it turns into a pitch.
 
 This is a finished Pixie Value Bomb™, the Launch Constraint Calculator, working right here on the page. Coaches enter their last virtual event (a masterclass, workshop or challenge) and answer a few questions about it. It names where the event is leaking, shows what each fix would have been worth in dollars, and ends with two buttons: **Book my Launch Diagnosis** and **Copy my diagnosis**.
 
-> **Try it now.** Press **Fill in an example**, then **Show my diagnosis**. The example numbers are made up, so you can see the whole result without your own. The booking button isn't connected in this copy.
+> **Try it now.** Put in your own numbers (rough guesses are fine), answer the questions, then press **Show my diagnosis**. The booking button isn't connected in this copy.
 
 @@CALCULATOR@@
 
@@ -88,7 +88,7 @@ Every finding comes with **a quick win** they can do this week. That's where Mes
 
 ## What comes back into the DM
 
-This is what lands in the DM when someone taps Copy my diagnosis (from the built-in example):
+This is what lands in the DM when someone taps Copy my diagnosis (an example result):
 
 ```
 My Launch Constraint diagnosis
