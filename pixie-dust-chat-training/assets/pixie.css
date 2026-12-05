@@ -1,0 +1,20 @@
+/* Pixie Dust Chat(TM) training: small additions on top of the Guidebook styles. Built by build_training.py. */
+.howto--5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:900px){.howto--5{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.howto--5{grid-template-columns:1fr}}
+.cta .cta-sub{margin:.5rem 0 0;max-width:46ch;opacity:.85}
+.tool .trap{margin-top:1rem}
+.lcc-frame{margin:1.25rem 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f7f7f5}
+.lcc-frame .tool-bar{border-bottom:1px solid var(--line)}
+.lcc-frame #lcc .wrap{padding:24px 16px 40px}
+.shot{margin:1.25rem 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{padding:.7rem 1rem;font-size:.88rem;color:var(--ink-muted);border-top:1px solid var(--line)}
+.dmcopy{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface-alt);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:12px;padding:1rem 1.1rem;font-size:.9rem;line-height:1.55}
+.cards3.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.cards3.cards2{grid-template-columns:1fr}}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.25rem 0 1.5rem}
+.flow-st{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem .85rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:600;font-size:.92rem;line-height:1.25}
+.flow-st em{font-style:normal;display:inline-grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--green);color:#fff;font-size:.75rem;flex:none}
+.flow-arr{font-style:normal;opacity:.5;font-weight:700}
+@media (max-width:640px){.flow{flex-direction:column;align-items:stretch}.flow-arr{text-align:center;transform:rotate(90deg)}}

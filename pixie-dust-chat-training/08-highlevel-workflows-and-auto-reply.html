@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HighLevel Workflows and Auto-Reply · Pixie Dust Chat™ Training · Coach Launch</title>
+<link rel="stylesheet" href="assets/coach-launch.css">
+<link rel="stylesheet" href="assets/guidebook.css">
+<link rel="stylesheet" href="assets/pixie.css">
+<style id="cl-gate-css">body>*:not(#cl-gate){display:none!important}</style>
+<script src="assets/gate.js"></script>
+</head>
+<body data-slug="08-highlevel-workflows-and-auto-reply">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="menu-btn" type="button" aria-label="Open the contents" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand" href="index.html"><img src="assets/coach-launch-logo.png" alt="Coach Launch"><span class="brand-txt"><b>Pixie Dust Chat™</b><span>Part 4 · Setup</span></span></a>
+    <span class="topbar-sp"></span>
+    <button class="srch" type="button" data-search aria-label="Search the training"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="srch-txt">Search the training</span><kbd>Ctrl K</kbd></button>
+    <a class="btn btn--sm" href="https://sniper.coachlaunch.com/academy" target="_blank" rel="noopener">JOIN THE ACADEMY</a>
+  </div>
+  <i class="readbar"></i>
+</header>
+
+<div class="shell">
+  <div class="toc-wrap"><nav class="toc" id="toc" aria-label="Contents"></nav></div>
+
+  <main class="page" id="top">
+
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Part 4 · Setup · Chapter 8</p>
+        <h1>HighLevel Workflows <span class="hl">and Auto-Reply</span></h1>
+      </div>
+      <div class="hero-art"><img src="assets/icons/pixie-dust-chat.svg" alt="Pixie Dust Chat™ icon"></div>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><span class="fact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><small>Read</small><b data-read-time>~5 min</b></div>
+      <div class="fact"><span class="fact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></span><small>Do</small><b>One action</b></div>
+      <div class="fact"><span class="fact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><small>Part</small><b>4 · Setup</b></div>
+      <div class="fact"><span class="fact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg></span><small>Then</small><b>Go Live by Hand</b></div>
+    </div>
+
+    <div class="minute">
+      <div class="minute-hd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>This chapter in one minute</div>
+      <ol>
+        <li><span>Three workflows do the follow-up: their answer → your value bomb, their result → their contact, and booked.</span></li>
+        <li><span>The comment auto-reply replies in public and sends Message 1. You need one for Instagram and one for Facebook.</span></li>
+        <li><span>Your nurture emails run from Workflow 2.</span></li>
+        <li><span>Nothing goes live until you've tested it from a personal account.</span></li>
+      </ol>
+    </div>
+
+    <div class="prose">
+
+    <section class="sec" id="how-to-build-any-workflow" data-toc="01 · How to build any workflow">
+      <p class="sec-num">01</p>
+      <h2>How to build <span class="hl">any workflow</span></h2>
+      <p>In HighLevel go to Automation → Workflows → Create Workflow → Start from scratch. Click Add New Trigger, then the + under it to add each action. Name it, Save, and only switch it to Publish after you've tested it.</p>
+    </section>
+
+    <section class="sec" id="workflow-1-their-answer-your-value-bomb" data-toc="02 · Workflow 1 · Their answer → your value bomb">
+      <p class="sec-num">02</p>
+      <h2>Workflow 1 · Their answer → your <span class="hl">value bomb</span></h2>
+      <ol class="steps"><li><span><strong>Trigger:</strong> Customer Replied, filtered to the Instagram and Facebook channels.</span></li><li><span><strong>If/Else branch</strong> on their reply (A, B, C or D). Answer A, B or C: send the matching Message 2 with your value bomb link (with ?cid={{contact.id}}) and add _link_sent. Skip this if a Send Message ad's automated response already sent it.</span></li><li><span><strong>Answer D:</strong> send the D version of Message 2, your event invite. No tool.</span></li><li><span><strong>No result after 20 hours:</strong> send your one follow-up DM, inside Meta's 24-hour window from their last message.</span></li></ol>
+    </section>
+
+    <section class="sec" id="workflow-2-their-result-their-contact" data-toc="03 · Workflow 2 · Their result → their contact">
+      <p class="sec-num">03</p>
+      <h2>Workflow 2 · Their result → <span class="hl">their contact</span></h2>
+      <ol class="steps"><li><span><strong>Trigger:</strong> Inbound Webhook. Copy its URL into your value bomb (Chapter 7), then finish the tool once yourself so HighLevel can see the fields it sends, and map them. Check your plan: this can be a paid trigger charged per run.</span></li><li><span><strong>Find the contact</strong> by the contact ID. No ID (they found the tool without a DM)? Find or create them by email.</span></li><li><span><strong>Update the contact:</strong> email and your custom fields.</span></li><li><span><strong>Add tags:</strong> _completed and the matching _fix_ tag.</span></li><li><span><strong>Start your email follow-up</strong> (finished, not booked).</span></li><li><span><strong>Add an Internal Notification</strong> (email or SMS to you or your team), so a person sends Message 3 within 2 hours.</span></li></ol>
+    </section>
+
+    <section class="sec" id="workflow-3-booked" data-toc="04 · Workflow 3 · Booked">
+      <p class="sec-num">04</p>
+      <h2>Workflow 3 · <span class="hl">Booked</span></h2>
+      <ol class="steps"><li><span><strong>Trigger:</strong> Customer Booked Appointment, on your call calendar.</span></li><li><span><strong>Add _booked,</strong> use Remove From Workflow to take them out of Workflow 1 and the not-booked emails, and start the booked emails.</span></li></ol>
+    </section>
+
+    <section class="sec" id="your-email-follow-up" data-toc="05 · Your email follow-up">
+      <p class="sec-num">05</p>
+      <h2>Your email <span class="hl">follow-up</span></h2>
+      <p>Build it as a workflow started by Workflow 2: a Send Email action, then Wait 1 day, then the next email, seven times. Your booked emails start from Workflow 3. The emails themselves come from the Pixie DM Script Builder (Chapter 6).</p>
+    </section>
+
+    <section class="sec" id="the-comment-auto-reply" data-toc="06 · The comment auto-reply">
+      <p class="sec-num">06</p>
+      <h2>The comment <span class="hl">auto-reply</span></h2>
+      <p>Name it "[Tool] Comment [KEYWORD] (Instagram)".</p>
+      <ol class="steps"><li><span><strong>Trigger:</strong> Instagram Comment(s) On A Post. Select your three posts, set the keyword filter to contains [KEYWORD], first-level comments only.</span></li><li><span><strong>Action 1:</strong> reply publicly to the comment: "Just sent it to your DMs. Check your Requests folder if you don't see it." Write two or three versions so they don't all look the same.</span></li><li><span><strong>Action 2:</strong> send the private reply with Message 1 (the A/B/C/D question). Meta allows one private reply, within 7 days of the comment, so it's never the link.</span></li><li><span><strong>Action 3:</strong> add a tag, so you can count where people came from.</span></li></ol>
+      <p>Copy the workflow for Facebook and change the trigger to Facebook Comment(s) On A Post. The Facebook trigger doesn't cover Instagram, so you need both.</p>
+    </section>
+
+    <section class="sec" id="test-before-anything-goes-live" data-toc="07 · Test before anything goes live">
+      <p class="sec-num">07</p>
+      <h2>Test before anything <span class="hl">goes live</span></h2>
+      <div class="watch"><small>The full test</small><p>From a personal account, comment your keyword on both apps: the public reply appears and Message 1 arrives (on Instagram it lands in Requests). Answer A, get the link with your contact ID in it, finish the tool, and check your email and result land on the same contact.</p></div>
+      <div class="pair"><div class="no"><small>✕ Not that</small><p>Switching a workflow to Publish because it looks right.</p></div><div class="yes"><small>✓ Do this</small><p>Test it end to end from a personal account first.</p></div></div>
+    </section>
+
+    <section class="sec" id="your-action" data-toc="08 · Your action">
+      <p class="sec-num">08</p>
+      <h2>Your <span class="hl">Action</span></h2>
+      <p>Tick it off when it's done. Your tick stays in this browser, and the contents marks this chapter complete.</p>
+      <ul class="actions" data-key="08-highlevel-workflows-and-auto-reply">
+        <li><label><input type="checkbox"><span>Run the Pixie HighLevel Builder (Part 3) to build and test Workflows 1, 2 and 3, your email follow-up and the comment auto-reply.</span></label></li>
+      </ul>
+    </section>
+
+    </div><!-- /prose -->
+
+    <nav class="endnav" aria-label="Previous and next chapter">
+      <a href="07-before-you-build-anything.html"><span class="arr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span><span><small>Chapter 7</small><b>Before You Build Anything</b></span></a>
+      <a class="nx" href="09-go-live-by-hand.html"><span><small>Chapter 9</small><b>Go Live by Hand</b></span><span class="arr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </nav>
+
+    <div class="cta">
+      <div>
+        <p class="eb">The $100K Day Academy™</p>
+        <h2>Every Piece of the Engine, <span class="hl">Connected</span></h2>
+        <p class="cta-sub">Pixie Dust Chat™ is one of nine steps. The Academy has all nine, built and connected, so every conversation fills an event that sells.</p>
+      </div>
+      <div class="cta-act"><a class="btn" href="https://sniper.coachlaunch.com/academy" target="_blank" rel="noopener">JOIN THE ACADEMY</a></div>
+    </div>
+
+    <p class="updated">Last updated 2026-12-05 · © Coach Launch. For your own business only. Not for resale or sharing.</p>
+  </main>
+  <aside class="otp-wrap"><nav class="otp" id="otp" aria-label="On this page"></nav></aside>
+</div>
+
+<script src="assets/chapters.js"></script>
+<script src="assets/guidebook.js"></script>
+</body>
+</html>
